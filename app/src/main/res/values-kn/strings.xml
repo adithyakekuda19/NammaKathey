@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ನಮ್ಮ ಕಥೆ</string>
+    <string name="app_subtitle">ರಾಷ್ಟ್ರೀಯ ಹೆಮ್ಮೆ · ಕರ್ನಾಟಕದ ವೀರರು</string>
+    <string name="tap_district">ಜಿಲ್ಲೆಯ ವೀರನ ಕಥೆ ಓದಲು ಜಿಲ್ಲೆಯನ್ನು ಸ್ಪರ್ಶಿಸಿ</string>
+    <string name="districts_count">ಕರ್ನಾಟಕದ %1$d ಜಿಲ್ಲೆಗಳು</string>
+    <string name="take_quiz">ಪ್ರಶ್ನೋತ್ತರ ಮಾಡಿ 🏅</string>
+    <string name="next_q">ಮುಂದಿನ ಪ್ರಶ್ನೆ</string>
+    <string name="see_result">ಫಲಿತಾಂಶ ನೋಡಿ</string>
+    <string name="done">ಮುಗಿಯಿತು</string>
+    <string name="profile_header">ನನ್ನ ಪರಂಪರೆ ಪದಕಗಳು</string>
+    <string name="reset">ಪದಕಗಳನ್ನು ಮರುಹೊಂದಿಸಿ</string>
+    <string name="statue_header">ಪ್ರತಿಮೆಗಳು ಮತ್ತು ಸ್ಮಾರಕಗಳು</string>
+    <string name="locate_me">ನನ್ನ ಸ್ಥಳ ಬಳಸಿ</string>
+    <string name="open_map">ನಕ್ಷೆಯಲ್ಲಿ ತೆರೆಯಿರಿ</string>
+    <string name="play_tts">ಜೋರಾಗಿ ಓದಿ</string>
+    <string name="back">ಹಿಂದೆ</string>
+    <string name="nav_map">ನಕ್ಷೆ</string>
+    <string name="nav_profile">ಪ್ರೊಫೈಲ್</string>
+    <string name="nav_statues">ಪ್ರತಿಮೆಗಳು</string>
+</resources>

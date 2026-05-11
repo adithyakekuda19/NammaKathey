@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/mapFragment">
+
+    <fragment
+        android:id="@+id/mapFragment"
+        android:name="com.mindmatrix.nammakathey.ui.map.DistrictMapFragment"
+        android:label="Map">
+        <action
+            android:id="@+id/action_map_to_storybook"
+            app:destination="@id/storybookFragment"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/storybookFragment"
+        android:name="com.mindmatrix.nammakathey.ui.storybook.StorybookFragment"
+        android:label="Storybook">
+        <argument
+            android:name="districtId"
+            app:argType="string"/>
+        <action
+            android:id="@+id/action_storybook_to_quiz"
+            app:destination="@id/quizFragment"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/quizFragment"
+        android:name="com.mindmatrix.nammakathey.ui.quiz.QuizFragment"
+        android:label="Quiz">
+        <argument
+            android:name="districtId"
+            app:argType="string"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.mindmatrix.nammakathey.ui.profile.ProfileFragment"
+        android:label="Profile"/>
+
+    <fragment
+        android:id="@+id/statueFragment"
+        android:name="com.mindmatrix.nammakathey.ui.statue.StatueFinderFragment"
+        android:label="Statues"/>
+
+</navigation>

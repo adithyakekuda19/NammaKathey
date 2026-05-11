@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+
+    <!-- Saffron / orange primary, deep blue accent -->
+    <color name="primary">#FFE65100</color>
+    <color name="primary_dark">#FFB23300</color>
+    <color name="primary_light">#FFFFD180</color>
+
+    <color name="accent">#FF1565C0</color>
+    <color name="accent_light">#FF90CAF9</color>
+
+    <color name="bg">#FFFFF8E7</color>
+    <color name="card_bg">#FFFFFFFF</color>
+    <color name="text_primary">#FF212121</color>
+    <color name="text_secondary">#FF616161</color>
+
+    <color name="correct">#FF2E7D32</color>
+    <color name="wrong">#FFC62828</color>
+    <color name="badge_earned">#FFFFE082</color>
+    <color name="badge_locked">#FFEEEEEE</color>
+
+    <!-- Pleasant gradient stops for district cards -->
+    <color name="card_grad_a">#FFFFE0B2</color>
+    <color name="card_grad_b">#FFFFCCBC</color>
+</resources>

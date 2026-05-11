@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Namma Kathey</string>
+    <string name="app_name_kn">ನಮ್ಮ ಕಥೆ</string>
+    <string name="app_subtitle">National Pride · Karnataka Heroes</string>
+
+    <string name="tap_district">Tap a district to read its hero\'s story</string>
+    <string name="tap_district_kn">ಜಿಲ್ಲೆಯ ವೀರನ ಕಥೆ ಓದಲು ಜಿಲ್ಲೆಯನ್ನು ಸ್ಪರ್ಶಿಸಿ</string>
+    <string name="districts_count">%1$d districts of Karnataka</string>
+
+    <string name="take_quiz">Take the Quiz 🏅</string>
+    <string name="take_quiz_kn">ಪ್ರಶ್ನೋತ್ತರ ಮಾಡಿ 🏅</string>
+    <string name="next_q">Next Question</string>
+    <string name="next_q_kn">ಮುಂದಿನ ಪ್ರಶ್ನೆ</string>
+    <string name="see_result">See Result</string>
+    <string name="see_result_kn">ಫಲಿತಾಂಶ ನೋಡಿ</string>
+    <string name="done">Done</string>
+    <string name="done_kn">ಮುಗಿಯಿತು</string>
+
+    <string name="profile_header">My Heritage Badges</string>
+    <string name="profile_header_kn">ನನ್ನ ಪರಂಪರೆ ಪದಕಗಳು</string>
+    <string name="reset">Reset Badges</string>
+    <string name="reset_kn">ಪದಕಗಳನ್ನು ಮರುಹೊಂದಿಸಿ</string>
+
+    <string name="statue_header">Statues &amp; Memorials</string>
+    <string name="statue_header_kn">ಪ್ರತಿಮೆಗಳು ಮತ್ತು ಸ್ಮಾರಕಗಳು</string>
+    <string name="locate_me">Use My Location</string>
+    <string name="locate_me_kn">ನನ್ನ ಸ್ಥಳ ಬಳಸಿ</string>
+    <string name="open_map">Open in Maps</string>
+    <string name="open_map_kn">ನಕ್ಷೆಯಲ್ಲಿ ತೆರೆಯಿರಿ</string>
+
+    <string name="play_tts">Read aloud</string>
+    <string name="back">Back</string>
+    <string name="nav_map">Map</string>
+    <string name="nav_profile">Profile</string>
+    <string name="nav_statues">Statues</string>
+</resources>

@@ -1,0 +1,626 @@
+{
+  "version": 1,
+  "lastUpdated": "2026-05-03",
+  "districts": [
+    {
+      "id": "bagalkote",
+      "name_en": "Bagalkote",
+      "name_kn": "ಬಾಗಲಕೋಟೆ",
+      "lat": 16.1869,
+      "lng": 75.6961,
+      "hero": {
+        "name_en": "Basaveshwara",
+        "name_kn": "ಬಸವೇಶ್ವರ",
+        "era": "12th Century",
+        "title_en": "Social Reformer & Philosopher",
+        "title_kn": "ಸಮಾಜ ಸುಧಾರಕ ಮತ್ತು ತತ್ವಜ್ಞಾನಿ",
+        "story_en": "Long ago, in the town of Bagewadi near Bagalkote, a boy named Basava grew up asking big questions. Why should some people be treated differently because of their birth? Why should women not have the same rights as men? Basava grew up to become a great thinker and minister to King Bijjala. He started a movement called the Lingayat tradition that welcomed everyone — farmers, weavers, washermen, scholars — as equals. He gathered people in a place called Anubhava Mantapa, the Hall of Experience, where anyone could speak their thoughts. Basava wrote beautiful short poems called Vachanas in simple Kannada, so that ordinary people could understand wisdom without needing scholars to explain it. His most famous teaching was: 'Work is worship.' He showed that no job is small and no person is less. Today, his ideas still inspire millions to fight for fairness and equality.",
+        "story_kn": "ಬಹಳ ಹಿಂದೆ, ಬಾಗಲಕೋಟೆ ಬಳಿಯ ಬಾಗೇವಾಡಿ ಎಂಬ ಊರಿನಲ್ಲಿ ಬಸವ ಎಂಬ ಹುಡುಗ ದೊಡ್ಡ ಪ್ರಶ್ನೆಗಳನ್ನು ಕೇಳುತ್ತಾ ಬೆಳೆದ. ಜನ್ಮದ ಆಧಾರದ ಮೇಲೆ ಜನರನ್ನು ಬೇರೆಯಾಗಿ ಏಕೆ ನಡೆಸಬೇಕು? ಮಹಿಳೆಯರಿಗೆ ಪುರುಷರಂತೆಯೇ ಹಕ್ಕುಗಳು ಏಕೆ ಸಿಗಬಾರದು? ಬಸವ ದೊಡ್ಡವನಾಗಿ ಮಹಾನ್ ಚಿಂತಕ ಮತ್ತು ಬಿಜ್ಜಳ ರಾಜನ ಮಂತ್ರಿಯಾದ. ಅವನು ಲಿಂಗಾಯತ ಪರಂಪರೆ ಎಂಬ ಚಳುವಳಿಯನ್ನು ಪ್ರಾರಂಭಿಸಿದ. ಅಲ್ಲಿ ರೈತರು, ನೇಕಾರರು, ಅಗಸರು, ಪಂಡಿತರು ಎಲ್ಲರೂ ಸಮಾನರಾಗಿದ್ದರು. ಅನುಭವ ಮಂಟಪ ಎಂಬ ಸ್ಥಳದಲ್ಲಿ ಯಾರು ಬೇಕಾದರೂ ತಮ್ಮ ಆಲೋಚನೆಗಳನ್ನು ಹಂಚಿಕೊಳ್ಳಬಹುದಾಗಿತ್ತು. ಬಸವ ವಚನಗಳೆಂಬ ಸುಂದರ ಕವನಗಳನ್ನು ಸರಳ ಕನ್ನಡದಲ್ಲಿ ಬರೆದರು. ಅವರ ಪ್ರಸಿದ್ಧ ಬೋಧನೆ: 'ಕಾಯಕವೇ ಕೈಲಾಸ.' ಯಾವ ಕೆಲಸವೂ ಸಣ್ಣದಲ್ಲ ಮತ್ತು ಯಾವ ವ್ಯಕ್ತಿಯೂ ಕಡಿಮೆಯಲ್ಲ ಎಂದು ತೋರಿಸಿದರು.",
+        "statue_name_en": "Basaveshwara Statue, Kudalasangama",
+        "statue_name_kn": "ಬಸವೇಶ್ವರ ಪ್ರತಿಮೆ, ಕೂಡಲಸಂಗಮ",
+        "statue_lat": 16.3686,
+        "statue_lng": 76.0228
+      }
+    },
+    {
+      "id": "ballari",
+      "name_en": "Ballari",
+      "name_kn": "ಬಳ್ಳಾರಿ",
+      "lat": 15.1394,
+      "lng": 76.9214,
+      "hero": {
+        "name_en": "Kumara Rama",
+        "name_kn": "ಕುಮಾರ ರಾಮ",
+        "era": "14th Century",
+        "title_en": "Brave Prince of Kampili",
+        "title_kn": "ಕಂಪಿಲಿಯ ವೀರ ರಾಜಕುಮಾರ",
+        "story_en": "Kumara Rama was the prince of Kampili kingdom in present-day Ballari. He is remembered as one of the bravest warriors of medieval Karnataka. From a young age, he showed great courage and skill in battle, leading his father's army to victory against many invaders. Stories say he could fight several enemies at once and never turned away from a challenge. When the Sultanate forces invaded Kampili, Kumara Rama fought to the very end rather than surrender. His sacrifice became legend, and folk songs in northern Karnataka still sing of his bravery centuries later. Children in Ballari grow up hearing of how the young prince stood firm even when all hope seemed lost — teaching us that real courage is doing what is right even when it is hard.",
+        "story_kn": "ಕುಮಾರ ರಾಮ ಇಂದಿನ ಬಳ್ಳಾರಿಯ ಕಂಪಿಲಿ ರಾಜ್ಯದ ರಾಜಕುಮಾರನಾಗಿದ್ದನು. ಮಧ್ಯಕಾಲೀನ ಕರ್ನಾಟಕದ ಧೈರ್ಯಶಾಲಿ ಯೋಧರಲ್ಲಿ ಒಬ್ಬನಾಗಿ ಅವನು ನೆನಪಿಸಿಕೊಳ್ಳಲ್ಪಡುತ್ತಾನೆ. ಚಿಕ್ಕ ವಯಸ್ಸಿನಿಂದಲೇ ಅವನು ಮಹಾನ್ ಧೈರ್ಯ ಮತ್ತು ಯುದ್ಧದಲ್ಲಿ ಕೌಶಲ್ಯವನ್ನು ತೋರಿಸಿದನು. ಸುಲ್ತಾನರ ಪಡೆಗಳು ಕಂಪಿಲಿಯ ಮೇಲೆ ದಾಳಿ ಮಾಡಿದಾಗ, ಕುಮಾರ ರಾಮ ಶರಣಾಗುವ ಬದಲು ಕೊನೆಯವರೆಗೂ ಹೋರಾಡಿದನು. ಅವನ ಬಲಿದಾನವು ದಂತಕಥೆಯಾಯಿತು. ಉತ್ತರ ಕರ್ನಾಟಕದ ಜಾನಪದ ಗೀತೆಗಳು ಶತಮಾನಗಳ ನಂತರವೂ ಅವನ ಧೈರ್ಯವನ್ನು ಹಾಡುತ್ತವೆ.",
+        "statue_name_en": "Kumara Rama Memorial, Kampili",
+        "statue_name_kn": "ಕುಮಾರ ರಾಮ ಸ್ಮಾರಕ, ಕಂಪಿಲಿ",
+        "statue_lat": 15.4019,
+        "statue_lng": 76.6075
+      }
+    },
+    {
+      "id": "belagavi",
+      "name_en": "Belagavi",
+      "name_kn": "ಬೆಳಗಾವಿ",
+      "lat": 15.8497,
+      "lng": 74.4977,
+      "hero": {
+        "name_en": "Sangolli Rayanna",
+        "name_kn": "ಸಂಗೊಳ್ಳಿ ರಾಯಣ್ಣ",
+        "era": "1798 - 1831",
+        "title_en": "Freedom Fighter & Folk Hero",
+        "title_kn": "ಸ್ವಾತಂತ್ರ್ಯ ಹೋರಾಟಗಾರ ಮತ್ತು ಜಾನಪದ ವೀರ",
+        "story_en": "In a small village called Sangolli in Belagavi district, a boy named Rayanna was born to a farming family. He grew up tall and strong and joined the army of Kittur, where the brave Rani Chennamma was queen. Rayanna became one of her most trusted soldiers. When the British East India Company tried to take Kittur away, Rayanna refused to give up. After Rani Chennamma was captured, he kept fighting from the forests with a small band of farmers and shepherds. They had no big guns or armies, only their courage and love for their land. Rayanna would attack British camps at night and disappear into the hills before dawn. The British finally caught him through betrayal. Even when they offered to spare his life if he surrendered, he refused. He was hanged from a banyan tree in Nandagad on 26 January 1831 — exactly 119 years before India became a republic. His last wish was to be born again on this same soil to fight for it once more. Today, his statue stands proudly in front of Bengaluru railway station.",
+        "story_kn": "ಬೆಳಗಾವಿ ಜಿಲ್ಲೆಯ ಸಂಗೊಳ್ಳಿ ಎಂಬ ಸಣ್ಣ ಗ್ರಾಮದಲ್ಲಿ ರಾಯಣ್ಣ ಎಂಬ ಹುಡುಗ ರೈತ ಕುಟುಂಬದಲ್ಲಿ ಜನಿಸಿದನು. ಅವನು ಎತ್ತರವಾಗಿ ಬಲಶಾಲಿಯಾಗಿ ಬೆಳೆದು ವೀರ ರಾಣಿ ಚೆನ್ನಮ್ಮನ ಕಿತ್ತೂರು ಸೈನ್ಯಕ್ಕೆ ಸೇರಿದನು. ರಾಯಣ್ಣ ಆಕೆಯ ನಂಬಿಕಸ್ಥ ಸೈನಿಕರಲ್ಲಿ ಒಬ್ಬನಾದನು. ಬ್ರಿಟಿಷರು ಕಿತ್ತೂರನ್ನು ಕಸಿದುಕೊಳ್ಳಲು ಪ್ರಯತ್ನಿಸಿದಾಗ, ರಾಯಣ್ಣ ಬಿಟ್ಟುಕೊಡಲಿಲ್ಲ. ರಾಣಿ ಚೆನ್ನಮ್ಮ ಸೆರೆಯಾದ ಮೇಲೆ ಅವನು ಕಾಡಿನಲ್ಲಿ ಸಣ್ಣ ಪಡೆಯೊಂದಿಗೆ ಹೋರಾಡುತ್ತಾ ಇದ್ದನು. ಅವರಲ್ಲಿ ದೊಡ್ಡ ಬಂದೂಕುಗಳು ಇರಲಿಲ್ಲ, ಕೇವಲ ಧೈರ್ಯ ಮತ್ತು ತಮ್ಮ ನೆಲದ ಮೇಲೆ ಪ್ರೀತಿ ಇತ್ತು. ಬ್ರಿಟಿಷರು ಅಂತಿಮವಾಗಿ ಮೋಸದಿಂದ ಅವನನ್ನು ಸೆರೆ ಹಿಡಿದರು. 1831ರ ಜನವರಿ 26ರಂದು ನಂದಗಡದಲ್ಲಿ ಅವನನ್ನು ಆಲದ ಮರಕ್ಕೆ ನೇಣು ಹಾಕಲಾಯಿತು. ಇಂದು ಅವನ ಪ್ರತಿಮೆ ಬೆಂಗಳೂರು ರೈಲ್ವೆ ನಿಲ್ದಾಣದ ಮುಂದೆ ಹೆಮ್ಮೆಯಿಂದ ನಿಂತಿದೆ.",
+        "statue_name_en": "Sangolli Rayanna Memorial, Nandagad",
+        "statue_name_kn": "ಸಂಗೊಳ್ಳಿ ರಾಯಣ್ಣ ಸ್ಮಾರಕ, ನಂದಗಡ",
+        "statue_lat": 15.6814,
+        "statue_lng": 74.5933
+      }
+    },
+    {
+      "id": "bengaluru_rural",
+      "name_en": "Bengaluru Rural",
+      "name_kn": "ಬೆಂಗಳೂರು ಗ್ರಾಮಾಂತರ",
+      "lat": 13.2257,
+      "lng": 77.5750,
+      "hero": {
+        "name_en": "Sir M. Visvesvaraya",
+        "name_kn": "ಸರ್ ಎಂ. ವಿಶ್ವೇಶ್ವರಯ್ಯ",
+        "era": "1861 - 1962",
+        "title_en": "Engineer & Statesman",
+        "title_kn": "ಇಂಜಿನಿಯರ್ ಮತ್ತು ರಾಜನೀತಿಜ್ಞ",
+        "story_en": "In the small village of Muddenahalli in Chikballapur (then part of Bengaluru Rural area), a quiet, brilliant boy named Mokshagundam Visvesvaraya was born to a poor Sanskrit-scholar family. His father died when he was young, and he walked many kilometres to school every day. He studied so hard that he became one of the greatest engineers India ever produced. He designed flood-control systems for cities, dams that gave water to thousands of farmers, and the famous Krishna Raja Sagara dam in Mandya. He served as the Diwan of Mysore, where he started the State Bank of Mysore, the Mysore University, and many factories. He believed in two things deeply: discipline, and that engineers can build a better country. Even at the age of 92, he still went to office in a clean suit. He lived to be 101 and was given India's highest honour, the Bharat Ratna. His birthday, September 15, is celebrated as Engineer's Day in India. He showed that hard work, planning, and honesty can change a whole nation.",
+        "story_kn": "ಬೆಂಗಳೂರು ಗ್ರಾಮಾಂತರದ ಮುದ್ದೇನಹಳ್ಳಿ ಎಂಬ ಸಣ್ಣ ಹಳ್ಳಿಯಲ್ಲಿ ಮೋಕ್ಷಗುಂಡಂ ವಿಶ್ವೇಶ್ವರಯ್ಯ ಎಂಬ ಶಾಂತ, ಪ್ರತಿಭಾವಂತ ಹುಡುಗ ಬಡ ಸಂಸ್ಕೃತ ಪಂಡಿತ ಕುಟುಂಬದಲ್ಲಿ ಜನಿಸಿದನು. ಅವನು ಇಷ್ಟು ಕಷ್ಟಪಟ್ಟು ಓದಿದನು ಎಂದರೆ ಭಾರತ ಕಂಡ ಶ್ರೇಷ್ಠ ಇಂಜಿನಿಯರ್‌ಗಳಲ್ಲಿ ಒಬ್ಬನಾದನು. ಅವನು ನಗರಗಳಿಗೆ ಪ್ರವಾಹ-ನಿಯಂತ್ರಣ ವ್ಯವಸ್ಥೆಗಳನ್ನು, ಸಾವಿರಾರು ರೈತರಿಗೆ ನೀರು ಕೊಡುವ ಅಣೆಕಟ್ಟುಗಳನ್ನು ಮತ್ತು ಮಂಡ್ಯದ ಕೃಷ್ಣ ರಾಜ ಸಾಗರ ಅಣೆಕಟ್ಟನ್ನು ವಿನ್ಯಾಸಗೊಳಿಸಿದನು. ಮೈಸೂರಿನ ದಿವಾನರಾಗಿ ಸೇವೆ ಸಲ್ಲಿಸಿದನು. 92 ವಯಸ್ಸಿನಲ್ಲೂ ಶಿಸ್ತಿನಿಂದ ಕಚೇರಿಗೆ ಹೋಗುತ್ತಿದ್ದನು. ಅವನು 101 ವರ್ಷ ಬದುಕಿದ್ದು ಭಾರತ ರತ್ನ ಪ್ರಶಸ್ತಿ ಪಡೆದಿದ್ದಾನೆ. ಸೆಪ್ಟೆಂಬರ್ 15ರ ಅವನ ಹುಟ್ಟುಹಬ್ಬವನ್ನು ಭಾರತದಲ್ಲಿ ಇಂಜಿನಿಯರ್‌ಗಳ ದಿನವಾಗಿ ಆಚರಿಸಲಾಗುತ್ತದೆ.",
+        "statue_name_en": "Visvesvaraya Memorial, Muddenahalli",
+        "statue_name_kn": "ವಿಶ್ವೇಶ್ವರಯ್ಯ ಸ್ಮಾರಕ, ಮುದ್ದೇನಹಳ್ಳಿ",
+        "statue_lat": 13.3819,
+        "statue_lng": 77.7547
+      }
+    },
+    {
+      "id": "bengaluru_urban",
+      "name_en": "Bengaluru Urban",
+      "name_kn": "ಬೆಂಗಳೂರು ನಗರ",
+      "lat": 12.9716,
+      "lng": 77.5946,
+      "hero": {
+        "name_en": "Kempe Gowda",
+        "name_kn": "ಕೆಂಪೇಗೌಡ",
+        "era": "1510 - 1569",
+        "title_en": "Founder of Bengaluru",
+        "title_kn": "ಬೆಂಗಳೂರಿನ ಸ್ಥಾಪಕ",
+        "story_en": "Five hundred years ago, a young chieftain named Kempe Gowda was hunting in a quiet area covered with forests and small villages. The story goes that he saw a hare turn around and chase his hunting dog — a sign, in those days, that the land was brave and lucky. Kempe Gowda decided this was the place to build a great city. With permission from the Vijayanagara emperor, he laid the foundation of Bengaluru in 1537. He built a mud fort, four watchtowers in the four directions to mark the city's boundaries, and many tanks (lakes) for water. He planned different streets for different trades — Chickpet for cloth, Balepet for bangles, Akkipet for rice. These streets still exist today with the same names! He believed a good ruler must care for water, learning, and ordinary people. The Bengaluru airport, the metro, and the bus station are all named after him. Every time you fly in or out of Bengaluru, you are honouring the man who imagined this city centuries ago.",
+        "story_kn": "ಐದು ನೂರು ವರ್ಷಗಳ ಹಿಂದೆ, ಕೆಂಪೇಗೌಡ ಎಂಬ ಯುವ ನಾಯಕ ಕಾಡುಗಳಿಂದ ಆವೃತವಾದ ಶಾಂತ ಪ್ರದೇಶದಲ್ಲಿ ಬೇಟೆಯಾಡುತ್ತಿದ್ದನು. ಒಂದು ಮೊಲ ತಿರುಗಿ ಅವನ ಬೇಟೆ ನಾಯಿಯನ್ನು ಬೆನ್ನಟ್ಟಿತೆಂದು ಕಥೆ ಹೇಳುತ್ತದೆ - ಆ ದಿನಗಳಲ್ಲಿ ಆ ನೆಲ ಧೈರ್ಯಶಾಲಿ ಎಂಬ ಸಂಕೇತ. ಕೆಂಪೇಗೌಡ ಇಲ್ಲಿಯೇ ಮಹಾನ್ ನಗರವನ್ನು ಕಟ್ಟಲು ನಿರ್ಧರಿಸಿದನು. ವಿಜಯನಗರ ಚಕ್ರವರ್ತಿಯ ಅನುಮತಿಯೊಂದಿಗೆ ಅವನು 1537ರಲ್ಲಿ ಬೆಂಗಳೂರಿನ ಅಡಿಪಾಯ ಹಾಕಿದನು. ಅವನು ಮಣ್ಣಿನ ಕೋಟೆ, ನಾಲ್ಕು ದಿಕ್ಕುಗಳಲ್ಲಿ ನಾಲ್ಕು ಗೋಪುರಗಳನ್ನು ಮತ್ತು ಅನೇಕ ಕೆರೆಗಳನ್ನು ಕಟ್ಟಿದನು. ಚಿಕ್ಕಪೇಟೆ ಬಟ್ಟೆಗಾಗಿ, ಬಳೆಪೇಟೆ ಬಳೆಗಳಿಗಾಗಿ, ಅಕ್ಕಿಪೇಟೆ ಅಕ್ಕಿಗಾಗಿ - ವಿವಿಧ ಬೀದಿಗಳನ್ನು ವಿವಿಧ ವ್ಯಾಪಾರಗಳಿಗಾಗಿ ಯೋಜಿಸಿದನು. ಬೆಂಗಳೂರು ವಿಮಾನ ನಿಲ್ದಾಣ, ಮೆಟ್ರೋ ಮತ್ತು ಬಸ್ ನಿಲ್ದಾಣ ಎಲ್ಲವೂ ಅವನ ಹೆಸರಿನಲ್ಲಿವೆ.",
+        "statue_name_en": "Kempe Gowda Statue, Vidhana Soudha",
+        "statue_name_kn": "ಕೆಂಪೇಗೌಡ ಪ್ರತಿಮೆ, ವಿಧಾನ ಸೌಧ",
+        "statue_lat": 12.9794,
+        "statue_lng": 77.5912
+      }
+    },
+    {
+      "id": "bidar",
+      "name_en": "Bidar",
+      "name_kn": "ಬೀದರ್",
+      "lat": 17.9133,
+      "lng": 77.5301,
+      "hero": {
+        "name_en": "Mahmud Gawan",
+        "name_kn": "ಮಹಮೂದ್ ಗವಾನ್",
+        "era": "1411 - 1481",
+        "title_en": "Statesman & Builder",
+        "title_kn": "ರಾಜನೀತಿಜ್ಞ ಮತ್ತು ನಿರ್ಮಾಪಕ",
+        "story_en": "Mahmud Gawan came from far-off Persia to make Bidar his home. He served as the Prime Minister of the Bahmani Sultanate and is remembered as one of the wisest and most honest leaders of his time. Even though he held great power, he lived simply and gave most of his wealth to others. He built the famous Mahmud Gawan Madrasa in Bidar — a beautiful three-storey school where students could study mathematics, science, philosophy and many languages for free. People came from across the world to learn there. He believed that knowledge is the greatest wealth a country can have. Sadly, jealous courtiers told lies about him to the Sultan, who ordered his execution. When Mahmud Gawan was being led away, he forgave everyone and only asked that his school be kept open. Today, the ruins of his madrasa still stand in Bidar, reminding us that good ideas live longer than the people who started them.",
+        "story_kn": "ಮಹಮೂದ್ ಗವಾನ್ ದೂರದ ಪರ್ಷಿಯಾದಿಂದ ಬೀದರ್‌ಗೆ ಬಂದು ಇದನ್ನೇ ತನ್ನ ಮನೆಯನ್ನಾಗಿಸಿಕೊಂಡನು. ಅವನು ಬಹಮನಿ ಸುಲ್ತಾನರ ಪ್ರಧಾನ ಮಂತ್ರಿಯಾಗಿ ಸೇವೆ ಸಲ್ಲಿಸಿದನು. ಅವನು ಬೀದರ್‌ನಲ್ಲಿ ಪ್ರಸಿದ್ಧ ಮಹಮೂದ್ ಗವಾನ್ ಮದರಸಾವನ್ನು ಕಟ್ಟಿದನು - ವಿದ್ಯಾರ್ಥಿಗಳು ಗಣಿತ, ವಿಜ್ಞಾನ, ತತ್ವಶಾಸ್ತ್ರ ಮತ್ತು ಅನೇಕ ಭಾಷೆಗಳನ್ನು ಉಚಿತವಾಗಿ ಕಲಿಯಬಹುದಾದ ಸುಂದರ ಮೂರು ಅಂತಸ್ತಿನ ಶಾಲೆ. ಜ್ಞಾನವೇ ದೇಶದ ಶ್ರೇಷ್ಠ ಸಂಪತ್ತು ಎಂದು ಅವನು ನಂಬಿದ್ದನು. ಇಂದಿಗೂ ಅವನ ಮದರಸಾದ ಅವಶೇಷಗಳು ಬೀದರ್‌ನಲ್ಲಿ ಉಳಿದಿವೆ.",
+        "statue_name_en": "Mahmud Gawan Madrasa, Bidar",
+        "statue_name_kn": "ಮಹಮೂದ್ ಗವಾನ್ ಮದರಸಾ, ಬೀದರ್",
+        "statue_lat": 17.9122,
+        "statue_lng": 77.5286
+      }
+    },
+    {
+      "id": "chamarajanagar",
+      "name_en": "Chamarajanagar",
+      "name_kn": "ಚಾಮರಾಜನಗರ",
+      "lat": 11.9261,
+      "lng": 76.9437,
+      "hero": {
+        "name_en": "Mahadeshwara",
+        "name_kn": "ಮಹದೇಶ್ವರ",
+        "era": "15th Century",
+        "title_en": "Saint & Folk Hero",
+        "title_kn": "ಸಂತ ಮತ್ತು ಜಾನಪದ ವೀರ",
+        "story_en": "Hidden in the seven hills of Chamarajanagar lived a holy man named Mahadeshwara, beloved across southern Karnataka. People say he could tame wild tigers, heal the sick, and walk through forests no one else dared enter. He travelled from village to village teaching that all people are equal — rich or poor, of any caste — and that kindness is the highest worship. Folk songs called Mahadeshwara Kavyas tell of his miracles in beautiful Kannada verse, and they have been sung by farmers and shepherds for hundreds of years. He chose to make his final home on Male Mahadeshwara Hill, deep in the forest. Every year, lakhs of pilgrims walk up the steep hills to his temple. His message is simple: love every living thing, and be brave enough to speak the truth.",
+        "story_kn": "ಚಾಮರಾಜನಗರದ ಏಳು ಬೆಟ್ಟಗಳಲ್ಲಿ ಮಹದೇಶ್ವರ ಎಂಬ ಪವಿತ್ರ ವ್ಯಕ್ತಿ ವಾಸಿಸುತ್ತಿದ್ದನು. ಅವನು ಕಾಡು ಹುಲಿಗಳನ್ನು ಪಳಗಿಸಬಲ್ಲನು, ರೋಗಿಗಳನ್ನು ಗುಣಪಡಿಸಬಲ್ಲನು ಎಂದು ಜನ ಹೇಳುತ್ತಾರೆ. ಶ್ರೀಮಂತ ಬಡವ, ಯಾವ ಜಾತಿಯವರೂ ಎಲ್ಲರೂ ಸಮಾನರು ಎಂದು ಅವನು ಹಳ್ಳಿಯಿಂದ ಹಳ್ಳಿಗೆ ಹೋಗಿ ಬೋಧಿಸಿದನು. ಮಹದೇಶ್ವರ ಕಾವ್ಯಗಳೆಂಬ ಜಾನಪದ ಗೀತೆಗಳು ಅವನ ಪವಾಡಗಳನ್ನು ಸುಂದರ ಕನ್ನಡದಲ್ಲಿ ಹೇಳುತ್ತವೆ.",
+        "statue_name_en": "Male Mahadeshwara Hills Temple",
+        "statue_name_kn": "ಮಲೆ ಮಹದೇಶ್ವರ ಬೆಟ್ಟ ದೇವಾಲಯ",
+        "statue_lat": 12.0339,
+        "statue_lng": 77.5933
+      }
+    },
+    {
+      "id": "chikkaballapura",
+      "name_en": "Chikkaballapura",
+      "name_kn": "ಚಿಕ್ಕಬಳ್ಳಾಪುರ",
+      "lat": 13.4355,
+      "lng": 77.7315,
+      "hero": {
+        "name_en": "Sir M. Visvesvaraya",
+        "name_kn": "ಸರ್ ಎಂ. ವಿಶ್ವೇಶ್ವರಯ್ಯ",
+        "era": "1861 - 1962",
+        "title_en": "Engineer & Bharat Ratna",
+        "title_kn": "ಇಂಜಿನಿಯರ್ ಮತ್ತು ಭಾರತ ರತ್ನ",
+        "story_en": "Muddenahalli, a tiny village in Chikkaballapura district, gave India one of its greatest sons. Mokshagundam Visvesvaraya was born here in 1861 to a poor scholar family. His father died when he was young, and to study he walked many kilometres to school in Chikkaballapura town. From there, with scholarships and stubborn hard work, he rose to become India's most famous engineer. He designed the Krishna Raja Sagara dam, the flood-control system of Hyderabad, and made the dry farms of the Deccan green. As Diwan of Mysore, he started the Mysore Soap Factory, the State Bank of Mysore, and Mysore University. He used to say, 'Industrialise or perish.' He worked till the age of 100 in a perfectly pressed suit. India gave him its highest honour, the Bharat Ratna, and his birthday — 15 September — is now celebrated every year as Engineer's Day. The boy from Muddenahalli showed that no village is too small to produce a giant.",
+        "story_kn": "ಚಿಕ್ಕಬಳ್ಳಾಪುರ ಜಿಲ್ಲೆಯ ಮುದ್ದೇನಹಳ್ಳಿ ಎಂಬ ಸಣ್ಣ ಗ್ರಾಮ ಭಾರತಕ್ಕೆ ತನ್ನ ಶ್ರೇಷ್ಠ ಪುತ್ರರಲ್ಲಿ ಒಬ್ಬರನ್ನು ನೀಡಿತು. ಮೋಕ್ಷಗುಂಡಂ ವಿಶ್ವೇಶ್ವರಯ್ಯ 1861ರಲ್ಲಿ ಇಲ್ಲಿ ಬಡ ಪಂಡಿತ ಕುಟುಂಬದಲ್ಲಿ ಜನಿಸಿದರು. ಅವರು ಭಾರತದ ಪ್ರಸಿದ್ಧ ಇಂಜಿನಿಯರ್ ಆಗಿ ಬೆಳೆದರು. ಕೃಷ್ಣ ರಾಜ ಸಾಗರ ಅಣೆಕಟ್ಟನ್ನು ವಿನ್ಯಾಸಗೊಳಿಸಿದರು. ಮೈಸೂರಿನ ದಿವಾನರಾಗಿ ಸೇವೆ ಸಲ್ಲಿಸಿದರು. ಭಾರತದ ಅತ್ಯುನ್ನತ ಗೌರವ ಭಾರತ ರತ್ನವನ್ನು ಪಡೆದರು. ಅವರ ಜನ್ಮದಿನ ಸೆಪ್ಟೆಂಬರ್ 15ನ್ನು ಇಂಜಿನಿಯರ್‌ಗಳ ದಿನವಾಗಿ ಆಚರಿಸಲಾಗುತ್ತದೆ.",
+        "statue_name_en": "Visvesvaraya Memorial, Muddenahalli",
+        "statue_name_kn": "ವಿಶ್ವೇಶ್ವರಯ್ಯ ಸ್ಮಾರಕ, ಮುದ್ದೇನಹಳ್ಳಿ",
+        "statue_lat": 13.3819,
+        "statue_lng": 77.7547
+      }
+    },
+    {
+      "id": "chikkamagaluru",
+      "name_en": "Chikkamagaluru",
+      "name_kn": "ಚಿಕ್ಕಮಗಳೂರು",
+      "lat": 13.3161,
+      "lng": 75.7720,
+      "hero": {
+        "name_en": "Baba Budan",
+        "name_kn": "ಬಾಬಾ ಬುಡಾನ್",
+        "era": "17th Century",
+        "title_en": "Sufi Saint Who Brought Coffee to India",
+        "title_kn": "ಭಾರತಕ್ಕೆ ಕಾಫಿ ತಂದ ಸೂಫಿ ಸಂತ",
+        "story_en": "In the 1600s, a holy man named Baba Budan travelled from his home in Chikkamagaluru on a long pilgrimage to Mecca. While returning through Yemen, he tasted a strange dark drink that gave warmth and energy. It was coffee. At that time, Yemen guarded its coffee beans like treasure — no one was allowed to take a single living seed out of the country. But Baba Budan carefully hid seven green coffee beans in his beard and walked all the way back to India. Seven, because in his Sufi tradition, seven is a sacred number. He planted those seven beans in the cool hills of Chikkamagaluru, on the slopes that would later be named the Baba Budan Hills after him. Those seven seeds became the very first coffee plants in India. Today, India is one of the world's biggest coffee producers, and almost every cup of South Indian filter coffee can be traced back to one quiet saint and seven hidden beans.",
+        "story_kn": "1600ರ ದಶಕದಲ್ಲಿ, ಬಾಬಾ ಬುಡಾನ್ ಎಂಬ ಪವಿತ್ರ ವ್ಯಕ್ತಿ ಚಿಕ್ಕಮಗಳೂರಿನಿಂದ ಮೆಕ್ಕಾಗೆ ತೀರ್ಥಯಾತ್ರೆ ಹೋದನು. ಯೆಮೆನ್ ಮೂಲಕ ಹಿಂದಿರುಗುವಾಗ ಅವನು ಕಾಫಿ ಎಂಬ ಪಾನೀಯವನ್ನು ರುಚಿ ನೋಡಿದನು. ಯೆಮೆನ್ ಕಾಫಿ ಬೀಜಗಳನ್ನು ಬಹಳ ಎಚ್ಚರಿಕೆಯಿಂದ ಕಾಪಾಡುತ್ತಿತ್ತು. ಆದರೆ ಬಾಬಾ ಬುಡಾನ್ ಏಳು ಹಸಿರು ಕಾಫಿ ಬೀಜಗಳನ್ನು ತನ್ನ ಗಡ್ಡದಲ್ಲಿ ಎಚ್ಚರಿಕೆಯಿಂದ ಮರೆಮಾಡಿ ಭಾರತಕ್ಕೆ ತಂದನು. ಚಿಕ್ಕಮಗಳೂರಿನ ತಂಪಾದ ಬೆಟ್ಟಗಳಲ್ಲಿ ಆ ಏಳು ಬೀಜಗಳನ್ನು ನೆಟ್ಟನು. ಆ ಬೆಟ್ಟಗಳಿಗೆ ನಂತರ ಬಾಬಾ ಬುಡಾನ್ ಗಿರಿ ಎಂದು ಹೆಸರಿಡಲಾಯಿತು. ಇಂದು ಭಾರತ ಪ್ರಪಂಚದ ಅತಿ ದೊಡ್ಡ ಕಾಫಿ ಉತ್ಪಾದಕ ರಾಷ್ಟ್ರಗಳಲ್ಲಿ ಒಂದು.",
+        "statue_name_en": "Baba Budan Giri Dargah",
+        "statue_name_kn": "ಬಾಬಾ ಬುಡಾನ್ ಗಿರಿ ದರ್ಗಾ",
+        "statue_lat": 13.3956,
+        "statue_lng": 75.7178
+      }
+    },
+    {
+      "id": "chitradurga",
+      "name_en": "Chitradurga",
+      "name_kn": "ಚಿತ್ರದುರ್ಗ",
+      "lat": 14.2226,
+      "lng": 76.4032,
+      "hero": {
+        "name_en": "Onake Obavva",
+        "name_kn": "ಒನಕೆ ಓಬವ್ವ",
+        "era": "18th Century",
+        "title_en": "Brave Woman Who Defended a Fort",
+        "title_kn": "ಕೋಟೆ ರಕ್ಷಿಸಿದ ಧೈರ್ಯವಂತೆ",
+        "story_en": "Chitradurga has a famous fort of seven walls — and one of the most amazing stories in all of Karnataka happened here, told by an ordinary woman with an ordinary tool. Obavva was the wife of a guard at the Chitradurga fort. One afternoon during the war with Hyder Ali's army, her husband came home for lunch. While he was eating, Obavva went to fetch water and noticed something terrible — enemy soldiers were quietly squeezing one by one through a narrow hole in the fort wall, planning a surprise attack. She had no sword, no warning bell — only her onake, the wooden pestle she used to pound rice. Without making a sound (so the enemy wouldn't run away), Obavva stood beside the hole and struck down each soldier as he crawled through. One after another, alone, she stopped them all. When her husband came looking for her, he found her standing exhausted and silent, the floor around her thick with proof of her courage. Obavva saved her fort — and her name has lived for 250 years. She reminds us that you don't need to be a soldier to be a hero.",
+        "story_kn": "ಚಿತ್ರದುರ್ಗದಲ್ಲಿ ಏಳು ಸುತ್ತಿನ ಪ್ರಸಿದ್ಧ ಕೋಟೆ ಇದೆ. ಇಲ್ಲಿ ಸಾಮಾನ್ಯ ಮಹಿಳೆಯೊಬ್ಬಳ ಅಸಾಮಾನ್ಯ ಕಥೆ ನಡೆಯಿತು. ಓಬವ್ವ ಚಿತ್ರದುರ್ಗ ಕೋಟೆಯ ಕಾವಲುಗಾರನ ಹೆಂಡತಿಯಾಗಿದ್ದಳು. ಹೈದರ್ ಅಲಿಯ ಸೈನ್ಯದ ಯುದ್ಧದ ಸಮಯದಲ್ಲಿ ಒಂದು ಮಧ್ಯಾಹ್ನ ಆಕೆಯ ಗಂಡ ಊಟಕ್ಕೆ ಮನೆಗೆ ಬಂದನು. ಆಗ ಓಬವ್ವ ನೀರು ತರಲು ಹೋದಾಗ ಶತ್ರು ಸೈನಿಕರು ಕೋಟೆ ಗೋಡೆಯಲ್ಲಿ ಸಣ್ಣ ರಂಧ್ರದ ಮೂಲಕ ಒಬ್ಬೊಬ್ಬರಾಗಿ ಒಳಗೆ ಬರುತ್ತಿರುವುದನ್ನು ಗಮನಿಸಿದಳು. ಆಕೆಯ ಬಳಿ ಖಡ್ಗವಾಗಲಿ, ಎಚ್ಚರಿಕೆಯ ಗಂಟೆಯಾಗಲಿ ಇರಲಿಲ್ಲ - ಕೇವಲ ಅಕ್ಕಿ ಕುಟ್ಟುವ ಒನಕೆ ಮಾತ್ರ ಇತ್ತು. ಶಬ್ದ ಮಾಡದೆ, ಆಕೆ ರಂಧ್ರದ ಪಕ್ಕದಲ್ಲಿ ನಿಂತು ಪ್ರತಿಯೊಬ್ಬ ಸೈನಿಕನು ಒಳಬರುವಾಗ ಒಬ್ಬೊಬ್ಬರಾಗಿ ಹೊಡೆದು ಬೀಳಿಸಿದಳು. ಆಕೆ ಒಬ್ಬಳೇ ಎಲ್ಲರನ್ನೂ ತಡೆದಳು. ಓಬವ್ವ ತನ್ನ ಕೋಟೆಯನ್ನು ಉಳಿಸಿದಳು.",
+        "statue_name_en": "Onake Obavva Kindi, Chitradurga Fort",
+        "statue_name_kn": "ಒನಕೆ ಓಬವ್ವ ಕಿಂಡಿ, ಚಿತ್ರದುರ್ಗ ಕೋಟೆ",
+        "statue_lat": 14.2306,
+        "statue_lng": 76.3978
+      }
+    },
+    {
+      "id": "dakshina_kannada",
+      "name_en": "Dakshina Kannada",
+      "name_kn": "ದಕ್ಷಿಣ ಕನ್ನಡ",
+      "lat": 12.8703,
+      "lng": 74.8806,
+      "hero": {
+        "name_en": "Rani Abbakka Chowta",
+        "name_kn": "ರಾಣಿ ಅಬ್ಬಕ್ಕ ಚೌಟ",
+        "era": "16th Century",
+        "title_en": "First Woman to Fight the Portuguese",
+        "title_kn": "ಪೋರ್ಚುಗೀಸರ ವಿರುದ್ಧ ಹೋರಾಡಿದ ಮೊದಲ ಮಹಿಳೆ",
+        "story_en": "On the coast of Dakshina Kannada, in a small kingdom called Ullal, ruled a queen named Abbakka Chowta. The Portuguese had taken over much of the western coast and demanded that every ruler pay them tribute. Most kings agreed, afraid of their cannons and warships. But Queen Abbakka refused. She built her own navy of small fast boats, made friends with Hindu, Muslim, and Jain communities (a rare thing in those times), and trained both men and women to fight. The Portuguese sent army after army to defeat her, but she beat them back every time — sometimes setting their ships on fire at night with burning arrows. They called her 'Abhaya Rani', the fearless queen. After more than 40 years of fighting, she was finally betrayed and captured. Even in prison, she refused to bow. Her last words were a fierce battle cry. Today, India honours her on a postage stamp, and a coast guard ship is named after her — but the bravest tribute is told in the Yakshagana folk plays of the coast, where her story has been performed for 400 years.",
+        "story_kn": "ದಕ್ಷಿಣ ಕನ್ನಡದ ಕರಾವಳಿಯಲ್ಲಿ ಉಳ್ಳಾಲ ಎಂಬ ಸಣ್ಣ ರಾಜ್ಯವನ್ನು ರಾಣಿ ಅಬ್ಬಕ್ಕ ಚೌಟ ಆಳುತ್ತಿದ್ದಳು. ಪೋರ್ಚುಗೀಸರು ಪಶ್ಚಿಮ ಕರಾವಳಿಯ ಬಹುಭಾಗವನ್ನು ವಶಪಡಿಸಿಕೊಂಡಿದ್ದರು. ಅನೇಕ ರಾಜರು ಭಯದಿಂದ ಅವರಿಗೆ ಕಪ್ಪ ಕೊಡುತ್ತಿದ್ದರು. ಆದರೆ ರಾಣಿ ಅಬ್ಬಕ್ಕ ಒಪ್ಪಲಿಲ್ಲ. ಆಕೆ ತನ್ನದೇ ಆದ ಸಣ್ಣ ವೇಗದ ದೋಣಿಗಳ ನೌಕಾಪಡೆಯನ್ನು ಕಟ್ಟಿದಳು. ಹಿಂದೂ, ಮುಸ್ಲಿಂ, ಜೈನ ಸಮುದಾಯಗಳೊಂದಿಗೆ ಸ್ನೇಹ ಮಾಡಿಕೊಂಡಳು. ಪುರುಷರು ಮತ್ತು ಮಹಿಳೆಯರಿಬ್ಬರಿಗೂ ಯುದ್ಧ ತರಬೇತಿ ನೀಡಿದಳು. ಪೋರ್ಚುಗೀಸರು ಆಕೆಯನ್ನು ಸೋಲಿಸಲು ಸೈನ್ಯದ ಮೇಲೆ ಸೈನ್ಯ ಕಳುಹಿಸಿದರು. ಆದರೆ ಪ್ರತಿ ಬಾರಿಯೂ ಆಕೆ ಗೆದ್ದಳು. ಅವರು ಆಕೆಯನ್ನು 'ಅಭಯ ರಾಣಿ' ಎಂದು ಕರೆದರು. 40 ವರ್ಷಗಳ ಯುದ್ಧದ ನಂತರ ಅಂತಿಮವಾಗಿ ಮೋಸದಿಂದ ಆಕೆಯನ್ನು ಸೆರೆಹಿಡಿಯಲಾಯಿತು. ಸೆರೆಯಲ್ಲೂ ಆಕೆ ತಲೆಬಾಗಲಿಲ್ಲ.",
+        "statue_name_en": "Rani Abbakka Statue, Ullal",
+        "statue_name_kn": "ರಾಣಿ ಅಬ್ಬಕ್ಕ ಪ್ರತಿಮೆ, ಉಳ್ಳಾಲ",
+        "statue_lat": 12.8081,
+        "statue_lng": 74.8589
+      }
+    },
+    {
+      "id": "davanagere",
+      "name_en": "Davanagere",
+      "name_kn": "ದಾವಣಗೆರೆ",
+      "lat": 14.4644,
+      "lng": 75.9218,
+      "hero": {
+        "name_en": "Madakari Nayaka",
+        "name_kn": "ಮದಕರಿ ನಾಯಕ",
+        "era": "18th Century",
+        "title_en": "Last Ruler of Chitradurga (Davanagere region)",
+        "title_kn": "ಚಿತ್ರದುರ್ಗದ ಕೊನೆಯ ಆಡಳಿತಗಾರ",
+        "story_en": "Madakari Nayaka was the brave king who ruled the Chitradurga–Davanagere region in the 1700s. Hyder Ali, the powerful ruler of Mysore, attacked his kingdom many times to make him surrender. Madakari Nayaka refused. He defended his hill fort with very few soldiers against an army many times larger. Even when food ran low and water was scarce, he and his people held out for months. The story of Onake Obavva (who defeated soldiers single-handed at his fort) happened during one of these sieges. In the end, only through betrayal was Madakari Nayaka captured. He died as a prisoner, but the love of his people for him never died. The folk songs of Davanagere and Chitradurga still call him 'Veera Madakari' — the brave Madakari — and remind children that real kings serve their people, not the other way around.",
+        "story_kn": "ಮದಕರಿ ನಾಯಕ 1700ರ ದಶಕದಲ್ಲಿ ಚಿತ್ರದುರ್ಗ-ದಾವಣಗೆರೆ ಪ್ರದೇಶವನ್ನು ಆಳಿದ ವೀರ ರಾಜ. ಮೈಸೂರಿನ ಬಲಶಾಲಿ ಆಡಳಿತಗಾರ ಹೈದರ್ ಅಲಿ ಅವನ ಮೇಲೆ ಅನೇಕ ಬಾರಿ ದಾಳಿ ಮಾಡಿದ. ಆದರೆ ಮದಕರಿ ನಾಯಕ ಶರಣಾಗಲಿಲ್ಲ. ಬಹಳ ಕಡಿಮೆ ಸೈನಿಕರೊಂದಿಗೆ ತನ್ನ ಬೆಟ್ಟದ ಕೋಟೆಯನ್ನು ರಕ್ಷಿಸಿದ. ಒನಕೆ ಓಬವ್ವನ ಕಥೆ ಇದೇ ಮುತ್ತಿಗೆಗಳಲ್ಲಿ ಒಂದರ ಸಮಯದಲ್ಲಿ ನಡೆಯಿತು. ಜಾನಪದ ಗೀತೆಗಳು ಇಂದಿಗೂ ಅವನನ್ನು 'ವೀರ ಮದಕರಿ' ಎಂದು ಕರೆಯುತ್ತವೆ.",
+        "statue_name_en": "Madakari Nayaka Statue, Chitradurga Fort",
+        "statue_name_kn": "ಮದಕರಿ ನಾಯಕ ಪ್ರತಿಮೆ, ಚಿತ್ರದುರ್ಗ ಕೋಟೆ",
+        "statue_lat": 14.2306,
+        "statue_lng": 76.3978
+      }
+    },
+    {
+      "id": "dharwad",
+      "name_en": "Dharwad",
+      "name_kn": "ಧಾರವಾಡ",
+      "lat": 15.4589,
+      "lng": 75.0078,
+      "hero": {
+        "name_en": "Dr. D. R. Bendre",
+        "name_kn": "ದ. ರಾ. ಬೇಂದ್ರೆ",
+        "era": "1896 - 1981",
+        "title_en": "Jnanpith Award-winning Poet",
+        "title_kn": "ಜ್ಞಾನಪೀಠ ಪ್ರಶಸ್ತಿ ವಿಜೇತ ಕವಿ",
+        "story_en": "Dattatreya Ramachandra Bendre — known to all as 'Da Ra Bendre' — was born in Dharwad and grew up among the songs of his family and the music of the Sahasaarambhi rains. He could write poetry the way most people breathe. He used the everyday Kannada of Dharwad, full of laughter and quick wit, and turned it into pure music. People say his poems sing themselves — and indeed many of them are sung as folk songs even today by people who don't know who wrote them. He helped start a literary group called Geleyara Gumpu (Friends' Group), where young writers met under banyan trees in Dharwad to share their work. In 1973, he won the Jnanpith Award — India's highest literary prize — for his collection 'Naaku Tanti'. He showed that the local language of an ordinary town can rise to become great literature. Children in Dharwad still memorise his poems, especially 'Belagu Aaytu', a joyful welcome to the morning.",
+        "story_kn": "ದತ್ತಾತ್ರೇಯ ರಾಮಚಂದ್ರ ಬೇಂದ್ರೆ - 'ದ ರಾ ಬೇಂದ್ರೆ' - ಧಾರವಾಡದಲ್ಲಿ ಜನಿಸಿದರು. ಅವರು ಧಾರವಾಡದ ದೈನಂದಿನ ಕನ್ನಡವನ್ನು ಬಳಸಿ ಶುದ್ಧ ಸಂಗೀತವನ್ನಾಗಿ ಪರಿವರ್ತಿಸಿದರು. ಅವರ ಕವಿತೆಗಳು ತಾವೇ ಹಾಡುತ್ತವೆ ಎಂದು ಜನ ಹೇಳುತ್ತಾರೆ. ಧಾರವಾಡದಲ್ಲಿ ಆಲದ ಮರಗಳ ಕೆಳಗೆ ಯುವ ಬರಹಗಾರರು ಸೇರುವ 'ಗೆಳೆಯರ ಗುಂಪು' ಎಂಬ ಸಾಹಿತ್ಯ ಬಳಗವನ್ನು ಪ್ರಾರಂಭಿಸಲು ಸಹಾಯ ಮಾಡಿದರು. 1973ರಲ್ಲಿ ಅವರ 'ನಾಕು ತಂತಿ' ಸಂಗ್ರಹಕ್ಕಾಗಿ ಜ್ಞಾನಪೀಠ ಪ್ರಶಸ್ತಿಯನ್ನು ಪಡೆದರು. ಧಾರವಾಡದ ಮಕ್ಕಳು ಇಂದಿಗೂ ಅವರ ಕವಿತೆಗಳನ್ನು ಕಂಠಪಾಠ ಮಾಡುತ್ತಾರೆ.",
+        "statue_name_en": "Bendre Bhavana, Sadhanakeri, Dharwad",
+        "statue_name_kn": "ಬೇಂದ್ರೆ ಭವನ, ಸಾಧನಕೇರಿ, ಧಾರವಾಡ",
+        "statue_lat": 15.4669,
+        "statue_lng": 75.0114
+      }
+    },
+    {
+      "id": "gadag",
+      "name_en": "Gadag",
+      "name_kn": "ಗದಗ",
+      "lat": 15.4310,
+      "lng": 75.6355,
+      "hero": {
+        "name_en": "Kumaravyasa",
+        "name_kn": "ಕುಮಾರವ್ಯಾಸ",
+        "era": "15th Century",
+        "title_en": "Poet of the Kannada Mahabharata",
+        "title_kn": "ಕನ್ನಡ ಮಹಾಭಾರತದ ಕವಿ",
+        "story_en": "Six hundred years ago, in the temple town of Gadag, a poet named Naranappa sat in front of the Veera Narayana temple every day and wrote poems. The story is loved by everyone in Gadag: he believed that the Lord himself was telling him the great story of the Mahabharata, and his job was simply to write it down in beautiful Kannada. He took the name 'Kumaravyasa' — the young Vyasa — out of humility, calling himself a small student of the original storyteller. His version of the Mahabharata, written in a poetic style called Bhamini Shatpadi, was the first to bring the giant Sanskrit epic into a Kannada that ordinary villagers could understand and enjoy. People sang his verses while ploughing fields and grinding grain. Even today, his palm-leaf manuscripts are kept safely in the Gadag temple. He showed that great stories belong to all of us, not just to scholars.",
+        "story_kn": "ಆರು ನೂರು ವರ್ಷಗಳ ಹಿಂದೆ, ಗದಗ ಎಂಬ ದೇವಾಲಯ ನಗರದಲ್ಲಿ ನಾರಣಪ್ಪ ಎಂಬ ಕವಿ ಪ್ರತಿದಿನ ವೀರನಾರಾಯಣ ದೇವಾಲಯದ ಮುಂದೆ ಕುಳಿತು ಕವಿತೆಗಳನ್ನು ಬರೆಯುತ್ತಿದ್ದರು. ಅವರು ತಮ್ಮನ್ನು 'ಕುಮಾರವ್ಯಾಸ' ಎಂದು ಕರೆದುಕೊಂಡರು. ಅವರ ಮಹಾಭಾರತ ಭಾಮಿನಿ ಷಟ್ಪದಿ ಎಂಬ ಶೈಲಿಯಲ್ಲಿ ಬರೆಯಲ್ಪಟ್ಟಿತು. ಸಾಮಾನ್ಯ ಗ್ರಾಮಸ್ಥರು ಅರ್ಥಮಾಡಿಕೊಳ್ಳುವ ಕನ್ನಡದಲ್ಲಿ ಬೃಹತ್ ಸಂಸ್ಕೃತ ಮಹಾಕಾವ್ಯವನ್ನು ತರಲು ಮೊದಲಿಗರಾಗಿದ್ದರು.",
+        "statue_name_en": "Veera Narayana Temple, Gadag",
+        "statue_name_kn": "ವೀರ ನಾರಾಯಣ ದೇವಾಲಯ, ಗದಗ",
+        "statue_lat": 15.4292,
+        "statue_lng": 75.6333
+      }
+    },
+    {
+      "id": "hassan",
+      "name_en": "Hassan",
+      "name_kn": "ಹಾಸನ",
+      "lat": 13.0033,
+      "lng": 76.0954,
+      "hero": {
+        "name_en": "Shantala Devi",
+        "name_kn": "ಶಾಂತಲಾ ದೇವಿ",
+        "era": "12th Century",
+        "title_en": "Queen, Dancer & Patron of Belur",
+        "title_kn": "ರಾಣಿ, ನೃತ್ಯಗಾರ್ತಿ ಮತ್ತು ಬೇಲೂರಿನ ಪೋಷಕಿ",
+        "story_en": "Shantala Devi was the queen of King Vishnuvardhana of the Hoysala empire — and she was also one of the greatest classical dancers Karnataka has ever known. She was so graceful that the king ordered the sculptors of the Belur temple in Hassan district to carve her exact dance poses into the stone pillars. Walk into Belur today, more than 800 years later, and you can still see the 'Shantala figures' — small stone women frozen mid-dance, every fold of their saris and every curve of their fingers exactly like Shantala's own. She also encouraged poets, sculptors, and scholars at her court, and supported the building of beautiful temples. She refused to follow rules that said queens must stay quiet and hidden — she travelled, she spoke, she created. Children in Hassan grow up looking at the carvings of her at Belur and learning that art is one of the strongest gifts a person can leave behind.",
+        "story_kn": "ಶಾಂತಲಾ ದೇವಿ ಹೊಯ್ಸಳ ಸಾಮ್ರಾಜ್ಯದ ರಾಜ ವಿಷ್ಣುವರ್ಧನನ ರಾಣಿಯಾಗಿದ್ದಳು. ಆಕೆ ಕರ್ನಾಟಕ ಕಂಡ ಶ್ರೇಷ್ಠ ಶಾಸ್ತ್ರೀಯ ನೃತ್ಯಗಾರ್ತಿಯರಲ್ಲಿ ಒಬ್ಬಳು. ಆಕೆಯ ನೃತ್ಯ ಎಷ್ಟು ಸುಂದರವಾಗಿತ್ತು ಎಂದರೆ ಹಾಸನ ಜಿಲ್ಲೆಯ ಬೇಲೂರು ದೇವಾಲಯದ ಶಿಲ್ಪಿಗಳಿಗೆ ಆಕೆಯ ನೃತ್ಯ ಭಂಗಿಗಳನ್ನು ಕಲ್ಲಿನಲ್ಲಿ ಕೆತ್ತಲು ರಾಜ ಆದೇಶಿಸಿದ. 800 ವರ್ಷಗಳ ನಂತರವೂ ಬೇಲೂರಿನಲ್ಲಿ 'ಶಾಂತಲಾ ಶಿಲ್ಪಗಳನ್ನು' ನೋಡಬಹುದು. ಆಕೆ ಕವಿಗಳು, ಶಿಲ್ಪಿಗಳು ಮತ್ತು ವಿದ್ವಾಂಸರನ್ನು ತನ್ನ ಆಸ್ಥಾನದಲ್ಲಿ ಪ್ರೋತ್ಸಾಹಿಸಿದಳು.",
+        "statue_name_en": "Belur Chennakeshava Temple, Hassan",
+        "statue_name_kn": "ಬೇಲೂರು ಚೆನ್ನಕೇಶವ ದೇವಾಲಯ, ಹಾಸನ",
+        "statue_lat": 13.1639,
+        "statue_lng": 75.8617
+      }
+    },
+    {
+      "id": "haveri",
+      "name_en": "Haveri",
+      "name_kn": "ಹಾವೇರಿ",
+      "lat": 14.7935,
+      "lng": 75.4044,
+      "hero": {
+        "name_en": "Sarvajna",
+        "name_kn": "ಸರ್ವಜ್ಞ",
+        "era": "16th Century",
+        "title_en": "The Wandering Poet of Three-Line Verses",
+        "title_kn": "ತ್ರಿಪದಿಗಳ ಸಂಚಾರಿ ಕವಿ",
+        "story_en": "In Haveri district, in a place called Abalur, lived a wandering poet who called himself Sarvajna — meaning 'the one who knows all'. But his fame is for the opposite reason: he taught huge truths in tiny three-line poems called Tripadi, so simple that any farmer or shepherd could remember them. Sarvajna walked from village to village, sleeping under trees and accepting whatever food was given. He wrote thousands of these little three-line poems about everything — kindness, hard work, foolishness, love, the value of education. One famous Tripadi says: 'No one is born with a sword in hand; no one is born stupid; only effort or laziness makes us what we become.' Centuries later, Karnataka's school children still study his Tripadis to learn wisdom in three short lines. He proved that big ideas don't need long books — sometimes three lines are enough.",
+        "story_kn": "ಹಾವೇರಿ ಜಿಲ್ಲೆಯ ಅಬಲೂರಿನಲ್ಲಿ ಸರ್ವಜ್ಞ ಎಂದು ಕರೆದುಕೊಳ್ಳುವ ಸಂಚಾರಿ ಕವಿಯೊಬ್ಬರು ವಾಸಿಸುತ್ತಿದ್ದರು. ಅವರು ತ್ರಿಪದಿಗಳೆಂಬ ಸಣ್ಣ ಮೂರು-ಸಾಲಿನ ಕವಿತೆಗಳಲ್ಲಿ ದೊಡ್ಡ ಸತ್ಯಗಳನ್ನು ಕಲಿಸಿದರು. ಯಾವುದೇ ರೈತ ಅಥವಾ ಕುರುಬ ಇವುಗಳನ್ನು ನೆನಪಿಡಬಹುದಾಗಿತ್ತು. ಸರ್ವಜ್ಞ ಗ್ರಾಮದಿಂದ ಗ್ರಾಮಕ್ಕೆ ನಡೆದು ಮರಗಳ ಕೆಳಗೆ ಮಲಗುತ್ತಿದ್ದರು. ಅವರು ದಯೆ, ಶ್ರಮ, ಪ್ರೀತಿ, ಶಿಕ್ಷಣದ ಬಗ್ಗೆ ಸಾವಿರಾರು ತ್ರಿಪದಿಗಳನ್ನು ಬರೆದರು.",
+        "statue_name_en": "Sarvajna Statue, Hirekerur",
+        "statue_name_kn": "ಸರ್ವಜ್ಞ ಪ್ರತಿಮೆ, ಹಿರೇಕೆರೂರು",
+        "statue_lat": 14.4475,
+        "statue_lng": 75.4017
+      }
+    },
+    {
+      "id": "kalaburagi",
+      "name_en": "Kalaburagi",
+      "name_kn": "ಕಲಬುರಗಿ",
+      "lat": 17.3297,
+      "lng": 76.8343,
+      "hero": {
+        "name_en": "Bandaya Nayaka",
+        "name_kn": "ಬಂಡಾಯ ನಾಯಕ",
+        "era": "Medieval Period",
+        "title_en": "Folk Hero of Kalaburagi",
+        "title_kn": "ಕಲಬುರಗಿಯ ಜಾನಪದ ವೀರ",
+        "story_en": "Kalaburagi (formerly Gulbarga) was the seat of the powerful Bahmani Sultanate, and many heroes are remembered here — Sufi saints, Sufi singers, and folk warriors who stood up for their villages against tax collectors and bandits. The folk traditions of Kalaburagi celebrate ordinary brave men and women — farmers who refused to bow to cruel landlords, shepherd-warriors who guarded their flocks from raiders, women who hid travellers fleeing from injustice. Hazrat Khwaja Bande Nawaz, the great Sufi saint of the 14th century, made his home here and taught love and equality. Lakhs of pilgrims still come to his dargah today, and people of every religion are welcomed equally inside. The story of Kalaburagi teaches us that 'hero' is not always one famous name — it is also the everyday courage of people who keep their land, language, and kindness alive across hard centuries.",
+        "story_kn": "ಕಲಬುರಗಿ (ಹಿಂದೆ ಗುಲ್ಬರ್ಗ) ಬಲಶಾಲಿ ಬಹಮನಿ ಸುಲ್ತಾನರ ರಾಜಧಾನಿಯಾಗಿತ್ತು. ಇಲ್ಲಿ ಅನೇಕ ವೀರರನ್ನು ನೆನಪಿಸಿಕೊಳ್ಳಲಾಗುತ್ತದೆ - ಸೂಫಿ ಸಂತರು, ಜಾನಪದ ಯೋಧರು. 14ನೇ ಶತಮಾನದ ಮಹಾನ್ ಸೂಫಿ ಸಂತ ಹಜರತ್ ಖ್ವಾಜಾ ಬಂದೇ ನವಾಜ್ ಇಲ್ಲಿಯೇ ತಮ್ಮ ಮನೆ ಮಾಡಿಕೊಂಡು ಪ್ರೀತಿ ಮತ್ತು ಸಮಾನತೆಯನ್ನು ಬೋಧಿಸಿದರು. ಲಕ್ಷಾಂತರ ಯಾತ್ರಿಕರು ಇಂದಿಗೂ ಅವರ ದರ್ಗಾಗೆ ಬರುತ್ತಾರೆ.",
+        "statue_name_en": "Khwaja Bande Nawaz Dargah, Kalaburagi",
+        "statue_name_kn": "ಖ್ವಾಜಾ ಬಂದೇ ನವಾಜ್ ದರ್ಗಾ, ಕಲಬುರಗಿ",
+        "statue_lat": 17.3389,
+        "statue_lng": 76.8408
+      }
+    },
+    {
+      "id": "kodagu",
+      "name_en": "Kodagu",
+      "name_kn": "ಕೊಡಗು",
+      "lat": 12.4244,
+      "lng": 75.7382,
+      "hero": {
+        "name_en": "Field Marshal K. M. Cariappa",
+        "name_kn": "ಫೀಲ್ಡ್ ಮಾರ್ಷಲ್ ಕೆ. ಎಂ. ಕಾರ್ಯಪ್ಪ",
+        "era": "1899 - 1993",
+        "title_en": "First Indian Commander-in-Chief of Indian Army",
+        "title_kn": "ಭಾರತೀಯ ಸೇನೆಯ ಮೊದಲ ಭಾರತೀಯ ಸೇನಾ ಮುಖ್ಯಸ್ಥ",
+        "story_en": "Kodavu Madappa Cariappa — known as Kipper to his friends — was born in the green coffee hills of Kodagu (Coorg) in 1899. From a young age he was disciplined, fair-minded, and extraordinarily calm under pressure. He joined the British Indian Army when India was still ruled by Britain. After India became free in 1947, the question was who could lead our newly-formed army. The answer was K. M. Cariappa. On 15 January 1949, he became the first Indian Commander-in-Chief of the Indian Army — that day is still celebrated every year as Army Day. He led India in the first war with Pakistan in 1947 over Kashmir. Years later, in 1986, he was given the highest rank possible: Field Marshal. Kodagu, with less than 1% of India's population, has given India two Field Marshals (Cariappa and Thimayya) — a record no other district can match. Kipper used to say, 'Whatever you do, do your duty.' He showed that quiet professionalism is the highest form of patriotism.",
+        "story_kn": "ಕೊಡವು ಮಾದಪ್ಪ ಕಾರ್ಯಪ್ಪ ಅವರು 1899ರಲ್ಲಿ ಕೊಡಗಿನ ಹಸಿರು ಕಾಫಿ ಬೆಟ್ಟಗಳಲ್ಲಿ ಜನಿಸಿದರು. 1947ರಲ್ಲಿ ಭಾರತ ಸ್ವತಂತ್ರವಾದ ನಂತರ ಹೊಸದಾಗಿ ರೂಪುಗೊಂಡ ಭಾರತೀಯ ಸೇನೆಯನ್ನು ಯಾರು ಮುನ್ನಡೆಸಬೇಕು ಎಂಬ ಪ್ರಶ್ನೆ ಬಂದಿತು. ಉತ್ತರ ಕೆ. ಎಂ. ಕಾರ್ಯಪ್ಪ. 1949ರ ಜನವರಿ 15ರಂದು ಅವರು ಭಾರತೀಯ ಸೇನೆಯ ಮೊದಲ ಭಾರತೀಯ ಸೇನಾ ಮುಖ್ಯಸ್ಥರಾದರು. ಆ ದಿನವನ್ನು ಪ್ರತಿ ವರ್ಷ ಸೇನಾ ದಿನವಾಗಿ ಆಚರಿಸಲಾಗುತ್ತದೆ. 1986ರಲ್ಲಿ ಅವರಿಗೆ ಫೀಲ್ಡ್ ಮಾರ್ಷಲ್ ಎಂಬ ಅತ್ಯುನ್ನತ ಶ್ರೇಣಿ ನೀಡಲಾಯಿತು.",
+        "statue_name_en": "Cariappa Memorial, Madikeri",
+        "statue_name_kn": "ಕಾರ್ಯಪ್ಪ ಸ್ಮಾರಕ, ಮಡಿಕೇರಿ",
+        "statue_lat": 12.4244,
+        "statue_lng": 75.7382
+      }
+    },
+    {
+      "id": "kolar",
+      "name_en": "Kolar",
+      "name_kn": "ಕೋಲಾರ",
+      "lat": 13.1370,
+      "lng": 78.1297,
+      "hero": {
+        "name_en": "Avani Sita",
+        "name_kn": "ಅವನಿ ಸೀತೆ",
+        "era": "Mythological / Ancient",
+        "title_en": "Legendary Mother & Symbol of Strength",
+        "title_kn": "ಪೌರಾಣಿಕ ತಾಯಿ ಮತ್ತು ಶಕ್ತಿಯ ಸಂಕೇತ",
+        "story_en": "Deep in Kolar district lies the ancient temple town of Avani, which the people there believe was the home of Sita — Lord Rama's wife — during her time of exile. According to local legend, after she was cast away from Ayodhya, the great sage Valmiki gave her shelter at his ashram in Avani, and it was here that her twin sons Lava and Kusha were born, raised, and taught by Sita herself. Imagine her — a queen who had lost her throne — patiently teaching her sons archery, mathematics, music, and most of all, courage. She did not curse her fate. She built two heroes out of her sorrow. The hill at Avani still has small ancient temples dedicated to Sita, Lava, and Kusha, and people in Kolar grow up believing their land was the cradle of those legendary children. Whether history or legend, the story has shaped Kolar's children for many generations: a single brave parent can raise heroes.",
+        "story_kn": "ಕೋಲಾರ ಜಿಲ್ಲೆಯಲ್ಲಿ ಪ್ರಾಚೀನ ದೇವಾಲಯ ನಗರ ಅವನಿ ಇದೆ. ಅಯೋಧ್ಯೆಯಿಂದ ಹೊರಹಾಕಲ್ಪಟ್ಟ ನಂತರ, ಮಹಾನ್ ಋಷಿ ವಾಲ್ಮೀಕಿ ಸೀತಾ ದೇವಿಗೆ ಅವನಿಯಲ್ಲಿನ ತನ್ನ ಆಶ್ರಮದಲ್ಲಿ ಆಶ್ರಯ ನೀಡಿದರು ಎಂದು ಸ್ಥಳೀಯ ದಂತಕಥೆ ಹೇಳುತ್ತದೆ. ಇಲ್ಲಿಯೇ ಆಕೆಯ ಅವಳಿ ಪುತ್ರರಾದ ಲವ ಮತ್ತು ಕುಶ ಜನಿಸಿದರು ಮತ್ತು ಬೆಳೆದರು. ಅವನಿ ಬೆಟ್ಟದಲ್ಲಿ ಸೀತಾ, ಲವ, ಕುಶ ಎಂಬ ಪ್ರಾಚೀನ ದೇವಾಲಯಗಳಿವೆ.",
+        "statue_name_en": "Avani Sita Parvati Temple",
+        "statue_name_kn": "ಅವನಿ ಸೀತಾ ಪಾರ್ವತಿ ದೇವಾಲಯ",
+        "statue_lat": 13.0492,
+        "statue_lng": 78.2406
+      }
+    },
+    {
+      "id": "koppal",
+      "name_en": "Koppal",
+      "name_kn": "ಕೊಪ್ಪಳ",
+      "lat": 15.3547,
+      "lng": 76.1543,
+      "hero": {
+        "name_en": "Kanakadasa",
+        "name_kn": "ಕನಕದಾಸ",
+        "era": "1509 - 1609",
+        "title_en": "Saint, Poet & Reformer",
+        "title_kn": "ಸಂತ, ಕವಿ ಮತ್ತು ಸುಧಾರಕ",
+        "story_en": "Kanakadasa was born in Bada (in present-day Haveri/Koppal region) into a shepherd-warrior family — what people then called a 'low caste'. When he came to Udupi to learn from the great teacher Vyasaraya, he was not allowed inside the main temple because of his caste. So he stood patiently outside the temple wall and sang a song of pure love to Lord Krishna. The story is loved by every child in Karnataka: the temple wall cracked open, and the idol of Krishna turned around to face him through the new opening. That opening is still there in the Udupi temple — visitors look through it and see Krishna 'turned for Kanaka' to this day. Kanakadasa wrote thousands of beautiful Kannada songs called Kirtanas, all of them attacking caste discrimination and teaching that God sees only the heart, not birth. He showed that a song can break a wall.",
+        "story_kn": "ಕನಕದಾಸರು ಬಾಡ ಎಂಬ ಊರಿನಲ್ಲಿ (ಇಂದಿನ ಹಾವೇರಿ/ಕೊಪ್ಪಳ ಪ್ರದೇಶ) ಕುರುಬ-ಯೋಧ ಕುಟುಂಬದಲ್ಲಿ ಜನಿಸಿದರು. ಉಡುಪಿಯಲ್ಲಿ ಗುರು ವ್ಯಾಸರಾಯರಿಂದ ಕಲಿಯಲು ಬಂದಾಗ ಅವರ ಜಾತಿಯ ಕಾರಣ ಮುಖ್ಯ ದೇವಾಲಯದ ಒಳಗೆ ಪ್ರವೇಶಿಸಲು ಅವಕಾಶವಿರಲಿಲ್ಲ. ಆದ್ದರಿಂದ ಅವರು ಗೋಡೆಯ ಹೊರಗೆ ನಿಂತು ಶ್ರೀ ಕೃಷ್ಣನಿಗೆ ಶುದ್ಧ ಪ್ರೀತಿಯ ಹಾಡನ್ನು ಹಾಡಿದರು. ಗೋಡೆ ಬಿರುಕು ಬಿಟ್ಟು ಕೃಷ್ಣನ ಮೂರ್ತಿ ಅವರ ಕಡೆಗೆ ತಿರುಗಿತು. ಆ ತೆರೆದ ಭಾಗ ಇಂದಿಗೂ ಉಡುಪಿ ದೇವಾಲಯದಲ್ಲಿದೆ. ಅವರು ಸಾವಿರಾರು ಸುಂದರ ಕೀರ್ತನೆಗಳನ್ನು ಬರೆದರು.",
+        "statue_name_en": "Kanakadasa Memorial, Kaginele",
+        "statue_name_kn": "ಕನಕದಾಸ ಸ್ಮಾರಕ, ಕಾಗಿನೆಲೆ",
+        "statue_lat": 14.7694,
+        "statue_lng": 75.4208
+      }
+    },
+    {
+      "id": "mandya",
+      "name_en": "Mandya",
+      "name_kn": "ಮಂಡ್ಯ",
+      "lat": 12.5218,
+      "lng": 76.8951,
+      "hero": {
+        "name_en": "Sir M. Visvesvaraya & KRS Builders",
+        "name_kn": "ಸರ್ ಎಂ. ವಿಶ್ವೇಶ್ವರಯ್ಯ ಮತ್ತು ಕೆಆರ್ಎಸ್ ನಿರ್ಮಾಪಕರು",
+        "era": "Early 1900s",
+        "title_en": "Engineer of the KRS Dam that Made Mandya Green",
+        "title_kn": "ಮಂಡ್ಯವನ್ನು ಹಸಿರಾಗಿಸಿದ ಕೆಆರ್ಎಸ್ ಅಣೆಕಟ್ಟಿನ ಇಂಜಿನಿಯರ್",
+        "story_en": "A hundred years ago, Mandya was a dry land. Farmers prayed for rain, but rain came when it pleased. Then a quiet engineer from Muddenahalli — Sir M. Visvesvaraya — designed a great dam across the Kaveri river called Krishna Raja Sagara, or KRS. Building it took thousands of workers, fifteen long years, and an enormous amount of careful planning. When the dam was finally finished in 1932, it changed Mandya forever. Suddenly, the canals from KRS could water lakhs of acres of farmland. Mandya became the sugarcane capital of Karnataka, full of green fields and prosperous farmers. The same dam also provided drinking water to Mysuru and Bengaluru. Without KRS, southern Karnataka would be a different place. Visvesvaraya gave Mandya not just a dam, but a future. Even today, when you bite into a piece of Mandya jaggery (bella) or drink Cauvery water in Bengaluru, you are tasting his gift.",
+        "story_kn": "ನೂರು ವರ್ಷಗಳ ಹಿಂದೆ ಮಂಡ್ಯ ಒಣ ಭೂಮಿಯಾಗಿತ್ತು. ರೈತರು ಮಳೆಗಾಗಿ ಪ್ರಾರ್ಥಿಸುತ್ತಿದ್ದರು. ಆಗ ಮುದ್ದೇನಹಳ್ಳಿಯ ಶಾಂತ ಇಂಜಿನಿಯರ್ ಸರ್ ಎಂ. ವಿಶ್ವೇಶ್ವರಯ್ಯ ಕಾವೇರಿ ನದಿಗೆ ಅಡ್ಡಲಾಗಿ ಕೃಷ್ಣ ರಾಜ ಸಾಗರ ಅಥವಾ ಕೆಆರ್ಎಸ್ ಎಂಬ ಮಹಾನ್ ಅಣೆಕಟ್ಟನ್ನು ವಿನ್ಯಾಸಗೊಳಿಸಿದರು. 1932ರಲ್ಲಿ ಅಣೆಕಟ್ಟು ಪೂರ್ಣಗೊಂಡಾಗ ಮಂಡ್ಯ ಶಾಶ್ವತವಾಗಿ ಬದಲಾಯಿತು. ಮಂಡ್ಯ ಕರ್ನಾಟಕದ ಕಬ್ಬು ರಾಜಧಾನಿಯಾಯಿತು. ಅದೇ ಅಣೆಕಟ್ಟು ಮೈಸೂರು ಮತ್ತು ಬೆಂಗಳೂರಿಗೆ ಕುಡಿಯುವ ನೀರನ್ನೂ ಒದಗಿಸುತ್ತದೆ.",
+        "statue_name_en": "KRS Dam Visvesvaraya Statue",
+        "statue_name_kn": "ಕೆಆರ್ಎಸ್ ಅಣೆಕಟ್ಟು ವಿಶ್ವೇಶ್ವರಯ್ಯ ಪ್ರತಿಮೆ",
+        "statue_lat": 12.4244,
+        "statue_lng": 76.5731
+      }
+    },
+    {
+      "id": "mysuru",
+      "name_en": "Mysuru",
+      "name_kn": "ಮೈಸೂರು",
+      "lat": 12.2958,
+      "lng": 76.6394,
+      "hero": {
+        "name_en": "Tipu Sultan",
+        "name_kn": "ಟಿಪ್ಪು ಸುಲ್ತಾನ್",
+        "era": "1750 - 1799",
+        "title_en": "The Tiger of Mysore",
+        "title_kn": "ಮೈಸೂರಿನ ಹುಲಿ",
+        "story_en": "Fath Ali Sahab Tipu — known to history as Tipu Sultan — ruled Mysore in the late 1700s and was one of the very first Indian rulers to fight the British East India Company head-on, with science, with strategy, and with no fear. He was called 'the Tiger of Mysore' because he loved tigers — his throne, his sword, his banners, even his uniforms had tigers on them. He used the world's earliest war rockets, called Mysorean rockets, against British armies long before Europe had similar weapons. He built roads, canals, factories making silk and watches, and welcomed scholars from across the world to his court at Srirangapatna. He fought four big wars with the British. He won some, lost some, and made peace when needed. In the final battle in May 1799, when the British stormed his fortress, his ministers begged him to escape disguised. He refused. He said, 'Better to live one day as a tiger than a thousand years as a sheep.' He died fighting on the walls of his own city. His tiger-throne, his rockets, and his courage are remembered around the world.",
+        "story_kn": "ಫತೇ ಅಲಿ ಸಾಹಿಬ್ ಟಿಪ್ಪು - ಇತಿಹಾಸದಲ್ಲಿ ಟಿಪ್ಪು ಸುಲ್ತಾನ್ - 1700ರ ದಶಕದ ಕೊನೆಯಲ್ಲಿ ಮೈಸೂರನ್ನು ಆಳಿದರು. ಬ್ರಿಟಿಷ್ ಈಸ್ಟ್ ಇಂಡಿಯಾ ಕಂಪನಿಯ ವಿರುದ್ಧ ನೇರವಾಗಿ ಹೋರಾಡಿದ ಮೊದಲ ಭಾರತೀಯ ಆಡಳಿತಗಾರರಲ್ಲಿ ಒಬ್ಬರು. ಅವರನ್ನು 'ಮೈಸೂರಿನ ಹುಲಿ' ಎಂದು ಕರೆಯಲಾಗುತ್ತಿತ್ತು. ಯುರೋಪ್‌ಗೆ ಇದೇ ರೀತಿಯ ಆಯುಧಗಳು ಇರುವ ಮೊದಲೇ ಅವರು ಮೈಸೂರಿನ ಯುದ್ಧ ರಾಕೆಟ್‌ಗಳನ್ನು ಬಳಸಿದರು. ಅವರ ಕೊನೆಯ ಮಾತುಗಳು: 'ಸಾವಿರ ವರ್ಷ ಕುರಿಯಂತೆ ಬದುಕುವುದಕ್ಕಿಂತ ಒಂದು ದಿನ ಹುಲಿಯಂತೆ ಬದುಕುವುದು ಲೇಸು.'",
+        "statue_name_en": "Tipu Sultan Summer Palace, Srirangapatna",
+        "statue_name_kn": "ಟಿಪ್ಪು ಸುಲ್ತಾನ್ ಬೇಸಿಗೆ ಅರಮನೆ, ಶ್ರೀರಂಗಪಟ್ಟಣ",
+        "statue_lat": 12.4119,
+        "statue_lng": 76.6967
+      }
+    },
+    {
+      "id": "raichur",
+      "name_en": "Raichur",
+      "name_kn": "ರಾಯಚೂರು",
+      "lat": 16.2076,
+      "lng": 77.3463,
+      "hero": {
+        "name_en": "Krishnadevaraya (Battle of Raichur)",
+        "name_kn": "ಕೃಷ್ಣದೇವರಾಯ (ರಾಯಚೂರು ಕದನ)",
+        "era": "1471 - 1529",
+        "title_en": "Vijayanagara Emperor & Conqueror of Raichur",
+        "title_kn": "ವಿಜಯನಗರ ಚಕ್ರವರ್ತಿ ಮತ್ತು ರಾಯಚೂರಿನ ವಿಜೇತ",
+        "story_en": "Krishnadevaraya, the greatest emperor of the Vijayanagara dynasty, fought one of his most famous battles at the Battle of Raichur in 1520. Raichur, sitting between two great rivers — Krishna and Tungabhadra — was a prize that two empires fought over for years. Krishnadevaraya led an enormous army, brought trained war elephants, used new gunpowder weapons, and outsmarted his enemies with brilliant strategy. He won — and the victory made Vijayanagara the most powerful empire in the south. But Krishnadevaraya was much more than a soldier. He was a poet who wrote in Telugu, a generous patron of Kannada, Sanskrit, and Telugu poets, and a builder of beautiful temples. Foreign travellers like Domingo Paes who visited his capital wrote that they had never seen a city as wealthy or as joyful as Vijayanagara (today's Hampi). His reign is remembered as a golden age. Raichur reminds us that great rulers fight not just to win land but to keep their people safe, prosperous, and culturally rich.",
+        "story_kn": "ವಿಜಯನಗರ ರಾಜವಂಶದ ಶ್ರೇಷ್ಠ ಚಕ್ರವರ್ತಿ ಕೃಷ್ಣದೇವರಾಯ 1520ರಲ್ಲಿ ರಾಯಚೂರು ಕದನವನ್ನು ಗೆದ್ದರು. ಕೃಷ್ಣಾ ಮತ್ತು ತುಂಗಭದ್ರಾ ಎರಡು ಮಹಾನ್ ನದಿಗಳ ನಡುವಿನ ರಾಯಚೂರು ಎರಡು ಸಾಮ್ರಾಜ್ಯಗಳು ವರ್ಷಗಟ್ಟಲೆ ಹೋರಾಡಿದ ಬಹುಮಾನವಾಗಿತ್ತು. ಕೃಷ್ಣದೇವರಾಯ ಯೋಧ ಮಾತ್ರವಲ್ಲ - ಅವರು ತೆಲುಗಿನಲ್ಲಿ ಬರೆದ ಕವಿ, ಕನ್ನಡ ಮತ್ತು ಸಂಸ್ಕೃತ ಕವಿಗಳ ಪೋಷಕ, ಮತ್ತು ಸುಂದರ ದೇವಾಲಯಗಳ ನಿರ್ಮಾಪಕ.",
+        "statue_name_en": "Raichur Fort",
+        "statue_name_kn": "ರಾಯಚೂರು ಕೋಟೆ",
+        "statue_lat": 16.2076,
+        "statue_lng": 77.3550
+      }
+    },
+    {
+      "id": "ramanagara",
+      "name_en": "Ramanagara",
+      "name_kn": "ರಾಮನಗರ",
+      "lat": 12.7159,
+      "lng": 77.2829,
+      "hero": {
+        "name_en": "Magadi Kempegowda",
+        "name_kn": "ಮಾಗಡಿ ಕೆಂಪೇಗೌಡ",
+        "era": "16th Century",
+        "title_en": "Founder of Bengaluru, Ruler of Magadi",
+        "title_kn": "ಬೆಂಗಳೂರಿನ ಸ್ಥಾಪಕ, ಮಾಗಡಿಯ ಆಡಳಿತಗಾರ",
+        "story_en": "Before he founded Bengaluru, Kempe Gowda's family ruled from Magadi, a small but proud kingdom in present-day Ramanagara district. The hills of Ramanagara — including the famous Savandurga, one of the largest single rocks in Asia — were his playground and training ground. From these hills he learned strategy: the value of high ground, water tanks, and watchtowers. Later, when he founded Bengaluru in 1537, he carried this hill-country wisdom with him. The four towers he built around Bengaluru to mark its boundaries were inspired by the watchtowers of Magadi. He retired back to Magadi in his old age, and his descendants continued to rule there for many generations. Even today, the town of Magadi has small temples and tanks built by Kempe Gowda, quietly waiting for curious children to come and discover that India's tech capital was built by a man from these very hills.",
+        "story_kn": "ಬೆಂಗಳೂರನ್ನು ಸ್ಥಾಪಿಸುವ ಮೊದಲು, ಕೆಂಪೇಗೌಡರ ಕುಟುಂಬ ಇಂದಿನ ರಾಮನಗರ ಜಿಲ್ಲೆಯ ಮಾಗಡಿಯಿಂದ ಆಳುತ್ತಿತ್ತು. ಏಷ್ಯಾದ ಅತಿ ದೊಡ್ಡ ಏಕಶಿಲೆಗಳಲ್ಲಿ ಒಂದಾದ ಸಾವನದುರ್ಗ ಸೇರಿದಂತೆ ರಾಮನಗರದ ಬೆಟ್ಟಗಳು ಅವರ ಆಟದ ಮೈದಾನವಾಗಿತ್ತು. ಇಲ್ಲಿಯೇ ಅವರು ಕೋಟೆಗಳು, ನೀರಿನ ಕೆರೆಗಳ ತಂತ್ರವನ್ನು ಕಲಿತರು. ಅವರ ಜೀವನದ ಕೊನೆಯಲ್ಲಿ ಮಾಗಡಿಗೆ ಮರಳಿ ಇಲ್ಲಿಯೇ ಜೀವನ ಕಳೆದರು.",
+        "statue_name_en": "Magadi Kempegowda Memorial",
+        "statue_name_kn": "ಮಾಗಡಿ ಕೆಂಪೇಗೌಡ ಸ್ಮಾರಕ",
+        "statue_lat": 12.9572,
+        "statue_lng": 77.2247
+      }
+    },
+    {
+      "id": "shivamogga",
+      "name_en": "Shivamogga",
+      "name_kn": "ಶಿವಮೊಗ್ಗ",
+      "lat": 13.9299,
+      "lng": 75.5681,
+      "hero": {
+        "name_en": "Kuvempu",
+        "name_kn": "ಕುವೆಂಪು",
+        "era": "1904 - 1994",
+        "title_en": "Jnanpith Poet, Wrote Karnataka State Anthem",
+        "title_kn": "ಜ್ಞಾನಪೀಠ ಕವಿ, ಕರ್ನಾಟಕ ರಾಜ್ಯಗೀತೆಯ ಲೇಖಕ",
+        "story_en": "Kuppali Venkatappa Puttappa — known to all of Karnataka as Kuvempu — was born in Kuppalli village in the Western Ghats of Shivamogga district, surrounded by misty forests, rivers, and singing birds. He grew up among the trees and animals, and they taught him as much as any teacher. Kuvempu wrote the Karnataka State Anthem 'Jaya Bharata Jananiya Tanujate' — every Kannadiga sings these words at school assemblies and on Independence Day, often without realising they were written by him. He believed deeply in two ideas: 'Vishva Manava' — a person who belongs to all of humanity, not just one caste or country — and the equality of all people, especially women and lower castes. His novel 'Malegalalli Madumagalu' (The Bride in the Hills) is one of the most beloved Kannada novels ever written. He won the Jnanpith Award in 1968. His old village house in Kuppalli is now a museum that thousands of children visit every year. Kuvempu showed that a poor village boy from a small district can speak for all of humanity.",
+        "story_kn": "ಕುಪ್ಪಳ್ಳಿ ವೆಂಕಟಪ್ಪ ಪುಟ್ಟಪ್ಪ - ಎಲ್ಲ ಕರ್ನಾಟಕಕ್ಕೆ ಕುವೆಂಪು ಎಂದು ಪರಿಚಿತರು - ಶಿವಮೊಗ್ಗ ಜಿಲ್ಲೆಯ ಪಶ್ಚಿಮ ಘಟ್ಟಗಳ ಕುಪ್ಪಳ್ಳಿ ಗ್ರಾಮದಲ್ಲಿ ಜನಿಸಿದರು. ಅವರು 'ಜಯ ಭಾರತ ಜನನಿಯ ತನುಜಾತೆ' ಎಂಬ ಕರ್ನಾಟಕ ರಾಜ್ಯಗೀತೆಯನ್ನು ಬರೆದರು. ಅವರು 'ವಿಶ್ವ ಮಾನವ' ಎಂಬ ಆಲೋಚನೆಯನ್ನು ಬಲವಾಗಿ ನಂಬಿದ್ದರು. ಅವರ ಕಾದಂಬರಿ 'ಮಲೆಗಳಲ್ಲಿ ಮದುಮಗಳು' ಕನ್ನಡ ಸಾಹಿತ್ಯದ ಶ್ರೇಷ್ಠ ಕೃತಿಗಳಲ್ಲಿ ಒಂದು. 1968ರಲ್ಲಿ ಜ್ಞಾನಪೀಠ ಪ್ರಶಸ್ತಿ ಪಡೆದರು.",
+        "statue_name_en": "Kuvempu's House Museum, Kuppalli",
+        "statue_name_kn": "ಕುವೆಂಪು ಮನೆ ಮ್ಯೂಸಿಯಂ, ಕುಪ್ಪಳ್ಳಿ",
+        "statue_lat": 13.7339,
+        "statue_lng": 75.2511
+      }
+    },
+    {
+      "id": "tumakuru",
+      "name_en": "Tumakuru",
+      "name_kn": "ತುಮಕೂರು",
+      "lat": 13.3392,
+      "lng": 77.1140,
+      "hero": {
+        "name_en": "Sri Siddaganga Swamiji",
+        "name_kn": "ಶ್ರೀ ಸಿದ್ಧಗಂಗಾ ಶ್ರೀಗಳು",
+        "era": "1907 - 2019",
+        "title_en": "The Walking God Who Fed and Taught Lakhs of Children",
+        "title_kn": "ಲಕ್ಷಾಂತರ ಮಕ್ಕಳಿಗೆ ಊಟ ಮತ್ತು ಶಿಕ್ಷಣ ನೀಡಿದ ನಡೆದಾಡುವ ದೇವರು",
+        "story_en": "Shivakumara Swamiji of Siddaganga Math in Tumakuru lived for 111 years and was lovingly called 'Nadedaaduva Devaru' — the walking god. For nearly 80 years, he ran a free residential school at Siddaganga where any child — from any caste, any religion, any income level — could come, get food, clothing, books, and education. Lakhs of children passed through his math. Many were children of farmers and labourers who could never have afforded school otherwise. They went on to become doctors, engineers, teachers, IAS officers, and farmers themselves. Swamiji woke up at 2 AM every single day, even at age 110, to do prayers and work. He wore simple cotton, ate simple food, and never took a single rupee for himself. He was given the Padma Bhushan in 2015 — and many believe he deserved the Bharat Ratna. When he passed away in 2019, lakhs of people came to bid him farewell. His school still runs. His message was simple: education and food for every child, no questions asked.",
+        "story_kn": "ತುಮಕೂರಿನ ಸಿದ್ಧಗಂಗಾ ಮಠದ ಶಿವಕುಮಾರ ಸ್ವಾಮೀಜಿ 111 ವರ್ಷ ಬದುಕಿದರು. ಅವರನ್ನು 'ನಡೆದಾಡುವ ದೇವರು' ಎಂದು ಪ್ರೀತಿಯಿಂದ ಕರೆಯುತ್ತಿದ್ದರು. ಸುಮಾರು 80 ವರ್ಷಗಳ ಕಾಲ ಅವರು ಸಿದ್ಧಗಂಗಾದಲ್ಲಿ ಉಚಿತ ವಸತಿ ಶಾಲೆ ನಡೆಸಿದರು. ಯಾವುದೇ ಜಾತಿ, ಧರ್ಮ, ಆದಾಯದ ಯಾವುದೇ ಮಗು ಅಲ್ಲಿಗೆ ಬಂದು ಆಹಾರ, ಬಟ್ಟೆ, ಪುಸ್ತಕ ಮತ್ತು ಶಿಕ್ಷಣ ಪಡೆಯಬಹುದಾಗಿತ್ತು. ಲಕ್ಷಾಂತರ ಮಕ್ಕಳು ಅವರ ಮಠದ ಮೂಲಕ ಹಾದು ಹೋದರು. 110 ವರ್ಷ ವಯಸ್ಸಿನಲ್ಲೂ ಪ್ರತಿದಿನ ಬೆಳಗ್ಗೆ 2 ಗಂಟೆಗೆ ಎದ್ದು ಪ್ರಾರ್ಥನೆ ಮತ್ತು ಕೆಲಸ ಮಾಡುತ್ತಿದ್ದರು. 2015ರಲ್ಲಿ ಪದ್ಮ ಭೂಷಣ ಪ್ರಶಸ್ತಿ ಪಡೆದರು.",
+        "statue_name_en": "Siddaganga Math, Tumakuru",
+        "statue_name_kn": "ಸಿದ್ಧಗಂಗಾ ಮಠ, ತುಮಕೂರು",
+        "statue_lat": 13.4136,
+        "statue_lng": 77.1019
+      }
+    },
+    {
+      "id": "udupi",
+      "name_en": "Udupi",
+      "name_kn": "ಉಡುಪಿ",
+      "lat": 13.3409,
+      "lng": 74.7421,
+      "hero": {
+        "name_en": "Madhvacharya",
+        "name_kn": "ಮಧ್ವಾಚಾರ್ಯ",
+        "era": "1238 - 1317",
+        "title_en": "Philosopher & Founder of Dvaita School",
+        "title_kn": "ತತ್ವಜ್ಞಾನಿ ಮತ್ತು ದ್ವೈತ ಶಾಲೆಯ ಸ್ಥಾಪಕ",
+        "story_en": "Madhvacharya was born in a small village called Pajaka near Udupi. From a very young age he was extraordinarily strong, sharp, and curious — there are folk stories of him picking up huge stones and walking through forests fearlessly as a child. He grew up to become one of India's three greatest philosophers (along with Adi Shankara and Ramanuja). He founded a school of thought called Dvaita Vedanta which taught that God and individual souls are eternally separate but lovingly connected — like a child and a parent. He wrote 37 important Sanskrit books, debated scholars from all over India, and never lost. He set up the famous Krishna Math at Udupi where he installed an idol of Lord Krishna himself, and started the system of eight monasteries (Ashta Mathas) that still take turns running the temple every two years — a beautiful tradition that has continued for 700 years. He showed that questioning, debating, and writing are sacred work — and that a small village near the sea can change Indian thought for centuries.",
+        "story_kn": "ಮಧ್ವಾಚಾರ್ಯರು ಉಡುಪಿ ಬಳಿಯ ಪಾಜಕ ಎಂಬ ಸಣ್ಣ ಗ್ರಾಮದಲ್ಲಿ ಜನಿಸಿದರು. ಅವರು ಭಾರತದ ಮೂರು ಶ್ರೇಷ್ಠ ತತ್ವಜ್ಞಾನಿಗಳಲ್ಲಿ ಒಬ್ಬರಾಗಿ ಬೆಳೆದರು. ಅವರು ದ್ವೈತ ವೇದಾಂತ ಎಂಬ ತತ್ವ ಶಾಲೆಯನ್ನು ಸ್ಥಾಪಿಸಿದರು. ಅವರು 37 ಪ್ರಮುಖ ಸಂಸ್ಕೃತ ಪುಸ್ತಕಗಳನ್ನು ಬರೆದರು. ಉಡುಪಿಯಲ್ಲಿ ಪ್ರಸಿದ್ಧ ಕೃಷ್ಣ ಮಠವನ್ನು ಸ್ಥಾಪಿಸಿದರು. ಅಷ್ಟ ಮಠಗಳ ವ್ಯವಸ್ಥೆಯನ್ನು ಆರಂಭಿಸಿದರು. ಈ 700 ವರ್ಷಗಳ ಪರಂಪರೆ ಇಂದಿಗೂ ಮುಂದುವರಿಯುತ್ತಿದೆ.",
+        "statue_name_en": "Sri Krishna Matha, Udupi",
+        "statue_name_kn": "ಶ್ರೀ ಕೃಷ್ಣ ಮಠ, ಉಡುಪಿ",
+        "statue_lat": 13.3434,
+        "statue_lng": 74.7480
+      }
+    },
+    {
+      "id": "uttara_kannada",
+      "name_en": "Uttara Kannada",
+      "name_kn": "ಉತ್ತರ ಕನ್ನಡ",
+      "lat": 14.7937,
+      "lng": 74.6869,
+      "hero": {
+        "name_en": "Dr. Shivaram Karanth",
+        "name_kn": "ಡಾ. ಶಿವರಾಮ ಕಾರಂತ",
+        "era": "1902 - 1997",
+        "title_en": "Jnanpith Author & Yakshagana Reformer",
+        "title_kn": "ಜ್ಞಾನಪೀಠ ಲೇಖಕ ಮತ್ತು ಯಕ್ಷಗಾನ ಸುಧಾರಕ",
+        "story_en": "Kota Shivaram Karanth was born in coastal Karnataka and is sometimes called 'a one-man university' because of how many things he did beautifully. He wrote 47 novels and around 240 books in total — fiction, science, history, environment, dictionaries, encyclopaedias for children, and even art books. He won the Jnanpith Award in 1977 for his novel 'Mookajjiya Kanasugalu' (The Dreams of Old Mookajji). But that was only one part of his life. He also revived Yakshagana, the traditional dance-drama of coastal Karnataka, by writing new stories for it and starting a famous troupe. He fought to protect the Western Ghats forests against destruction long before 'environment' became a popular word. He travelled across rural India making children's books because he believed every child deserves a library. He used to wake up before dawn and write standing up at a tall desk. When he died at 95, India lost one of its truest all-rounders. He showed that one person, with curiosity and discipline, can do the work of ten lifetimes.",
+        "story_kn": "ಕೋಟ ಶಿವರಾಮ ಕಾರಂತರು ಕರಾವಳಿ ಕರ್ನಾಟಕದಲ್ಲಿ ಜನಿಸಿದರು. ಅವರನ್ನು 'ಒಂದು ವ್ಯಕ್ತಿ ವಿಶ್ವವಿದ್ಯಾಲಯ' ಎಂದು ಕರೆಯಲಾಗುತ್ತದೆ. ಅವರು 47 ಕಾದಂಬರಿಗಳನ್ನು ಮತ್ತು ಒಟ್ಟು ಸುಮಾರು 240 ಪುಸ್ತಕಗಳನ್ನು ಬರೆದರು. 'ಮೂಕಜ್ಜಿಯ ಕನಸುಗಳು' ಕಾದಂಬರಿಗಾಗಿ 1977ರಲ್ಲಿ ಜ್ಞಾನಪೀಠ ಪ್ರಶಸ್ತಿ ಪಡೆದರು. ಯಕ್ಷಗಾನವನ್ನು ಪುನರುಜ್ಜೀವನಗೊಳಿಸಿದರು. ಪಶ್ಚಿಮ ಘಟ್ಟಗಳ ಪರಿಸರವನ್ನು ರಕ್ಷಿಸಲು ಹೋರಾಡಿದರು.",
+        "statue_name_en": "Karanth Memorial, Saligrama",
+        "statue_name_kn": "ಕಾರಂತ ಸ್ಮಾರಕ, ಸಾಲಿಗ್ರಾಮ",
+        "statue_lat": 13.5933,
+        "statue_lng": 74.7350
+      }
+    },
+    {
+      "id": "vijayanagara",
+      "name_en": "Vijayanagara",
+      "name_kn": "ವಿಜಯನಗರ",
+      "lat": 15.3350,
+      "lng": 76.4600,
+      "hero": {
+        "name_en": "Hakka & Bukka",
+        "name_kn": "ಹಕ್ಕ ಮತ್ತು ಬುಕ್ಕ",
+        "era": "14th Century",
+        "title_en": "Founders of Vijayanagara Empire (Hampi)",
+        "title_kn": "ವಿಜಯನಗರ ಸಾಮ್ರಾಜ್ಯದ (ಹಂಪಿ) ಸ್ಥಾಪಕರು",
+        "story_en": "In the 1300s, two brothers named Harihara and Bukka — known to everyone as Hakka and Bukka — saw the temples and traditions of southern India being destroyed by invading armies. They were captured, taken north, and forced to convert. But they escaped. They came back south, met a wise saint named Vidyaranya, and on his advice, founded a brand-new empire on the banks of the Tungabhadra river in 1336. They called it Vijayanagara — 'City of Victory'. From a few brothers and a handful of soldiers, this empire grew to cover almost all of South India for over 200 years. Vijayanagara protected Karnataka, Andhra Pradesh, Tamil Nadu, and Kerala from invaders. It became one of the wealthiest cities in the world, full of beautiful temples, marketplaces overflowing with rubies and silk, and scholars and poets writing in many languages. Today, the ruins of Vijayanagara — known as Hampi — are a UNESCO World Heritage Site. When you walk among the giant stones of Hampi, you walk through what two ordinary brothers built with courage and vision.",
+        "story_kn": "1300ರ ದಶಕದಲ್ಲಿ, ಹರಿಹರ ಮತ್ತು ಬುಕ್ಕ - ಎಲ್ಲರಿಗೂ ಹಕ್ಕ ಮತ್ತು ಬುಕ್ಕ ಎಂದು ಪರಿಚಿತ - ದಕ್ಷಿಣ ಭಾರತದ ದೇವಾಲಯಗಳು ಮತ್ತು ಸಂಪ್ರದಾಯಗಳು ನಾಶವಾಗುವುದನ್ನು ಕಂಡರು. ಅವರು ತಪ್ಪಿಸಿಕೊಂಡು ಜ್ಞಾನಿ ಸಂತ ವಿದ್ಯಾರಣ್ಯರನ್ನು ಭೇಟಿಯಾದರು. ಅವರ ಸಲಹೆಯ ಮೇಲೆ 1336ರಲ್ಲಿ ತುಂಗಭದ್ರಾ ನದಿಯ ದಡದಲ್ಲಿ ಹೊಸ ಸಾಮ್ರಾಜ್ಯವನ್ನು ಸ್ಥಾಪಿಸಿದರು. ಅದನ್ನು ವಿಜಯನಗರ - 'ವಿಜಯದ ನಗರ' - ಎಂದು ಕರೆದರು. ಇಂದು ವಿಜಯನಗರದ ಅವಶೇಷಗಳು - ಹಂಪಿ - ಯುನೆಸ್ಕೋ ವಿಶ್ವ ಪರಂಪರೆಯ ತಾಣ.",
+        "statue_name_en": "Virupaksha Temple, Hampi",
+        "statue_name_kn": "ವಿರೂಪಾಕ್ಷ ದೇವಾಲಯ, ಹಂಪಿ",
+        "statue_lat": 15.3350,
+        "statue_lng": 76.4600
+      }
+    },
+    {
+      "id": "vijayapura",
+      "name_en": "Vijayapura",
+      "name_kn": "ವಿಜಯಪುರ",
+      "lat": 16.8302,
+      "lng": 75.7100,
+      "hero": {
+        "name_en": "Ibrahim Adil Shah II",
+        "name_kn": "ಇಬ್ರಾಹಿಂ ಆದಿಲ್ ಶಾಹ II",
+        "era": "1571 - 1627",
+        "title_en": "Sultan of Music, Builder of Gol Gumbaz Era",
+        "title_kn": "ಸಂಗೀತದ ಸುಲ್ತಾನ್, ಗೋಲ್ ಗುಂಬಜ್ ಯುಗದ ನಿರ್ಮಾಪಕ",
+        "story_en": "Vijayapura (formerly Bijapur) was the capital of the Adil Shahi dynasty, and one of its most beloved rulers was Ibrahim Adil Shah II — who is remembered not for war, but for music, poetry, and harmony between communities. He spoke Kannada, Persian, and Hindavi (early Urdu) fluently. He played the tambura beautifully and wrote a famous book of music and poetry called 'Kitab-i-Nauras' (Book of Nine Emotions). His court welcomed Hindu and Muslim scholars equally. He called himself a 'son' of both Goddess Saraswati and Sufi saints — and was sometimes nicknamed 'Jagatguru', teacher of the world. The huge dome called Gol Gumbaz, built shortly after his time, became one of the largest domes in the world; you can stand inside its 'whispering gallery' and hear someone whisper from across the hall. The Vijayapura of those days was a city of music. Ibrahim Adil Shah II showed that a great ruler is not the one who wins wars — but the one who creates beauty and brings people together.",
+        "story_kn": "ವಿಜಯಪುರ (ಹಿಂದಿನ ಬಿಜಾಪುರ) ಆದಿಲ್ ಶಾಹಿ ರಾಜವಂಶದ ರಾಜಧಾನಿಯಾಗಿತ್ತು. ಇದರ ಪ್ರಿಯ ಆಡಳಿತಗಾರರಲ್ಲಿ ಒಬ್ಬರು ಇಬ್ರಾಹಿಂ ಆದಿಲ್ ಶಾಹ II - ಅವರನ್ನು ಯುದ್ಧಕ್ಕಾಗಿ ಅಲ್ಲ, ಸಂಗೀತ, ಕಾವ್ಯ ಮತ್ತು ಸಮುದಾಯಗಳ ನಡುವಿನ ಸಾಮರಸ್ಯಕ್ಕಾಗಿ ನೆನಪಿಸಿಕೊಳ್ಳಲಾಗುತ್ತದೆ. ಅವರು ಕನ್ನಡ, ಪರ್ಷಿಯನ್ ಮತ್ತು ಹಿಂದವಿಯಲ್ಲಿ ಮಾತನಾಡಬಲ್ಲರು. ಅವರು 'ಕಿತಾಬ್-ಇ-ನವರಸ್' ಎಂಬ ಪ್ರಸಿದ್ಧ ಸಂಗೀತ ಪುಸ್ತಕವನ್ನು ಬರೆದರು. ವಿಶ್ವದ ಅತಿ ದೊಡ್ಡ ಗುಮ್ಮಟಗಳಲ್ಲಿ ಒಂದಾದ ಗೋಲ್ ಗುಂಬಜ್ ಅವರ ಕಾಲದ ಸ್ವಲ್ಪ ನಂತರ ಕಟ್ಟಲಾಯಿತು.",
+        "statue_name_en": "Gol Gumbaz, Vijayapura",
+        "statue_name_kn": "ಗೋಲ್ ಗುಂಬಜ್, ವಿಜಯಪುರ",
+        "statue_lat": 16.8294,
+        "statue_lng": 75.7361
+      }
+    },
+    {
+      "id": "yadgir",
+      "name_en": "Yadgir",
+      "name_kn": "ಯಾದಗಿರಿ",
+      "lat": 16.7666,
+      "lng": 77.1361,
+      "hero": {
+        "name_en": "Local Folk Heroes of Yadgir",
+        "name_kn": "ಯಾದಗಿರಿಯ ಸ್ಥಳೀಯ ಜಾನಪದ ವೀರರು",
+        "era": "Various Periods",
+        "title_en": "Guardians of Krishna River Land",
+        "title_kn": "ಕೃಷ್ಣಾ ನದಿ ಭೂಮಿಯ ರಕ್ಷಕರು",
+        "story_en": "Yadgir district sits on the banks of the great Krishna river — and like all rivers, the Krishna has carried both blessings and floods, both pilgrims and invaders. The folk traditions of Yadgir tell stories of unnamed local heroes: shepherds who stood up to bandit raids, women who guided travellers safely across river fords during floods, village elders who refused to bow to cruel landlords. Yadgir was carved out as a separate district in 2010 from Kalaburagi, but its history runs much deeper — through the Chalukyas, the Bahmanis, the Vijayanagara empire, and the Nizams. The Yadgiri Fort, built on a hill, has seen many of these powers come and go. Today, some of Karnataka's hardest-working farmers cultivate cotton, jowar, and pulses on this land. The hero of Yadgir is the everyday person — the farmer, the weaver, the teacher in a small village school — who keeps a young district moving forward. Sometimes the bravest stories are the ones nobody famous wrote down.",
+        "story_kn": "ಯಾದಗಿರಿ ಜಿಲ್ಲೆ ಮಹಾನ್ ಕೃಷ್ಣಾ ನದಿಯ ದಡದಲ್ಲಿದೆ. ಯಾದಗಿರಿಯ ಜಾನಪದ ಪರಂಪರೆಗಳು ಹೆಸರಿಲ್ಲದ ಸ್ಥಳೀಯ ವೀರರ ಕಥೆಗಳನ್ನು ಹೇಳುತ್ತವೆ - ಕುರುಬರು, ನೀರಿನ ಪ್ರವಾಹಗಳ ಸಮಯದಲ್ಲಿ ಪ್ರಯಾಣಿಕರನ್ನು ಸುರಕ್ಷಿತವಾಗಿ ಮಾರ್ಗದರ್ಶನ ಮಾಡಿದ ಮಹಿಳೆಯರು, ಕ್ರೂರ ಭೂಮಾಲೀಕರಿಗೆ ತಲೆಬಾಗಲು ನಿರಾಕರಿಸಿದ ಗ್ರಾಮದ ಹಿರಿಯರು. ಯಾದಗಿರಿ ಕೋಟೆ ಬೆಟ್ಟದ ಮೇಲೆ ಕಟ್ಟಲ್ಪಟ್ಟಿದೆ. ಯಾದಗಿರಿಯ ವೀರ ದೈನಂದಿನ ವ್ಯಕ್ತಿ - ರೈತ, ನೇಕಾರ, ಸಣ್ಣ ಗ್ರಾಮ ಶಾಲೆಯ ಶಿಕ್ಷಕ.",
+        "statue_name_en": "Yadgiri Fort",
+        "statue_name_kn": "ಯಾದಗಿರಿ ಕೋಟೆ",
+        "statue_lat": 16.7666,
+        "statue_lng": 77.1361
+      }
+    }
+  ]
+}
